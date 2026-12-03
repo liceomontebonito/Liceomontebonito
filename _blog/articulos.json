@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "2026-12-03-edad-prejardin-jardin-transicion-colombia",
+    "fecha": "2026-12-03",
+    "titulo": "¿A qué edad entra un niño a prejardín, jardín y transición en Colombia?",
+    "titulo_seo": "Edad para prejardín, jardín y transición en Colombia",
+    "emoji": "🎒",
+    "descripcion": "Prejardín, jardín y transición: edades en Colombia, qué grado es obligatorio, si hay examen de admisión y cómo elegir un buen jardín infantil.",
+    "resumen": "Guía para familias: edades de cada grado del preescolar, qué dice la norma, señales de que tu hijo está listo y cómo elegir jardín infantil.",
+    "categoria": "educacion",
+    "minutos": 7,
+    "palabras_clave": ["edad prejardín Colombia", "edad jardín", "edad transición", "preescolar obligatorio", "elegir jardín infantil", "jardín infantil Dosquebradas", "jardín infantil Pereira", "matrículas preescolar"],
+    "faq": [
+      {"pregunta": "¿A qué edad entra un niño a prejardín en Colombia?", "respuesta": "La edad de referencia para prejardín es 3 años; para jardín, 4 años, y para transición, 5 años. Primero de primaria se recomienda a los 6 años."},
+      {"pregunta": "¿Es obligatorio el preescolar en Colombia?", "respuesta": "Solo el grado transición es obligatorio. Prejardín y jardín son opcionales, aunque se discute un proyecto para ampliar la educación obligatoria a los tres grados del preescolar."},
+      {"pregunta": "¿Mi hijo necesita haber hecho jardín para entrar a transición?", "respuesta": "No. La norma prohíbe exigir prejardín o jardín como requisito para ingresar al grado de transición."},
+      {"pregunta": "¿Un jardín puede hacerle examen de admisión a mi hijo?", "respuesta": "No debería. El ingreso a los grados del preescolar no puede condicionarse a pruebas de admisión ni a exámenes psicológicos o de conocimientos."}
+    ],
+    "fuentes": [
+      {"titulo": "Decreto 2247 de 1997 — Función Pública", "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=1221"},
+      {"titulo": "Concepto 188733 de 2019 del Ministerio de Educación sobre la edad de ingreso", "url": "https://www.ambitojuridico.com/sites/default/files/BancoMedios/Archivos/cpto-188733-19.pdf"},
+      {"titulo": "Ministerio de Educación — Condiciones de calidad para la educación inicial (2025)", "url": "https://www.mineducacion.gov.co/1780/w3-article-426052.html"},
+      {"titulo": "El País — Colombia podría pasar de 10 a 14 años de educación obligatoria (2026)", "url": "https://www.elpais.com.co/colombia/colombia-podria-pasar-de-10-a-14-anos-de-educacion-obligatoria-asi-cambiaria-el-sistema-escolar-1337.html"},
+      {"titulo": "OPS/OMS — Para crecer sanos, los niños tienen que pasar menos tiempo sentados y jugar más (2019)", "url": "https://www.paho.org/es/noticias/24-4-2019-para-crecer-sanos-ninos-tienen-que-pasar-menos-tiempo-sentados-jugar-mas"}
+    ]
+  },
+  {
+    "slug": "2025-07-27-baja-natalidad",
+    "fecha": "2025-07-27",
+    "titulo": "Causas de la baja natalidad en Colombia",
+    "emoji": "📉",
+    "descripcion": "Análisis de las causas de la baja natalidad en Colombia: educación, economía, anticoncepción y cambios culturales.",
+    "resumen": "Analizamos los factores sociales, económicos y culturales que influyen en la reducción de la tasa de natalidad en nuestro país y sus implicaciones futuras.",
+    "categoria": "sociedad",
+    "minutos": 5,
+    "palabras_clave": ["natalidad", "colombia", "educación", "economía", "población"],
+    "existente": true
+  },
+  {
+    "slug": "2025-07-27-bienvenida",
+    "fecha": "2025-07-27",
+    "titulo": "Bienvenida al Blog",
+    "emoji": "🎉",
+    "descripcion": "Bienvenida al blog del Liceo Montebonito.",
+    "resumen": "Nos complace dar la bienvenida a nuestro nuevo blog educativo. Aquí encontrarás contenido valioso para fortalecer la educación y el vínculo entre familias y docentes.",
+    "categoria": "noticias",
+    "minutos": 2,
+    "palabras_clave": ["bienvenida", "blog", "familias", "docentes"],
+    "existente": true
+  }
+]
