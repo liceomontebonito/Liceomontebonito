@@ -1,5 +1,66 @@
 [
   {
+    "slug": "2026-12-03-tiempo-de-pantalla-ninos-3-a-5-anos",
+    "fecha": "2026-12-03",
+    "titulo": "¿Cuánto tiempo de pantalla es recomendable para un niño de 3 a 5 años?",
+    "titulo_seo": "Tiempo de pantalla en niños de 3 a 5 años: cuánto es sano",
+    "emoji": "📱",
+    "descripcion": "Tiempo de pantalla en niños de 3 a 5 años: lo que recomiendan la OMS y los pediatras, señales de exceso y cómo poner límites en casa sin peleas.",
+    "resumen": "Cuánto tiempo frente a pantallas es sano en preescolar según la OMS, cómo afecta el desarrollo y consejos prácticos para poner límites, también en vacaciones.",
+    "categoria": "desarrollo",
+    "minutos": 7,
+    "palabras_clave": [
+      "tiempo de pantalla niños",
+      "pantallas niños 3 a 5 años",
+      "recomendación OMS pantallas",
+      "límites celular niños",
+      "niños y tecnología",
+      "vacaciones sin pantallas",
+      "crianza Dosquebradas",
+      "jardín infantil Pereira"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Cuántas horas de pantalla puede ver un niño de 3 años?",
+        "respuesta": "La OMS recomienda que los niños de 3 y 4 años no pasen más de una hora al día frente a pantallas de forma sedentaria, y que cuanto menos, mejor."
+      },
+      {
+        "pregunta": "¿Es malo que mi hijo coma viendo videos?",
+        "respuesta": "Se recomienda evitarlo. Las comidas son un momento de conversación y de aprender a reconocer el hambre y la saciedad; la AAP y Red PaPaz sugieren que sean momentos sin pantallas."
+      },
+      {
+        "pregunta": "¿Las pantallas afectan el lenguaje de los niños?",
+        "respuesta": "El uso excesivo y en solitario se asocia con menos habilidades de lenguaje, sobre todo porque desplaza la conversación y el juego. Si notas que tu hijo habla poco para su edad, consulta al pediatra."
+      },
+      {
+        "pregunta": "¿Cómo le quito el celular a mi hijo sin que haga una rabieta?",
+        "respuesta": "Avísale antes de apagar, usa rutinas fijas, desactiva la reproducción automática y sostén el límite con calma; la frustración suele pasar en pocos minutos."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "OPS/OMS — Para crecer sanos, los niños tienen que pasar menos tiempo sentados y jugar más (2019)",
+        "url": "https://www.paho.org/es/noticias/24-4-2019-para-crecer-sanos-ninos-tienen-que-pasar-menos-tiempo-sentados-jugar-mas"
+      },
+      {
+        "titulo": "HealthyChildren.org (AAP) — Cómo ayudar a los niños a crecer en un mundo digital",
+        "url": "https://www.healthychildren.org/spanish/family-life/media/paginas/helping-kids-thrive-in-a-digital-world-aap-policy-explained.aspx"
+      },
+      {
+        "titulo": "El Tiempo — Recomendaciones de Red PaPaz para acompañar la crianza en la era digital (2025)",
+        "url": "https://www.eltiempo.com/vida/educacion/los-ninos-no-deben-ver-pantallas-mientras-comen-ni-antes-de-dormir-esta-y-mas-recomendaciones-para-acompanar-la-crianza-en-la-era-digital-3518401"
+      },
+      {
+        "titulo": "UNICEF — Uso de la tecnología en la primera infancia: qué saber",
+        "url": "https://www.unicef.org/uruguay/crianza/primeros-anos/uso-de-la-tecnologia-en-la-primera-infancia-que-saber"
+      },
+      {
+        "titulo": "Madigan et al. — Association Between Screen Time and Children's Performance on a Developmental Screening Test, JAMA Pediatrics (2019)",
+        "url": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2722666"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-03-edad-prejardin-jardin-transicion-colombia",
     "fecha": "2026-12-03",
     "titulo": "¿A qué edad entra un niño a prejardín, jardín y transición en Colombia?",
@@ -9,19 +70,55 @@
     "resumen": "Guía para familias: edades de cada grado del preescolar, qué dice la norma, señales de que tu hijo está listo y cómo elegir jardín infantil.",
     "categoria": "educacion",
     "minutos": 7,
-    "palabras_clave": ["edad prejardín Colombia", "edad jardín", "edad transición", "preescolar obligatorio", "elegir jardín infantil", "jardín infantil Dosquebradas", "jardín infantil Pereira", "matrículas preescolar"],
+    "palabras_clave": [
+      "edad prejardín Colombia",
+      "edad jardín",
+      "edad transición",
+      "preescolar obligatorio",
+      "elegir jardín infantil",
+      "jardín infantil Dosquebradas",
+      "jardín infantil Pereira",
+      "matrículas preescolar"
+    ],
     "faq": [
-      {"pregunta": "¿A qué edad entra un niño a prejardín en Colombia?", "respuesta": "La edad de referencia para prejardín es 3 años; para jardín, 4 años, y para transición, 5 años. Primero de primaria se recomienda a los 6 años."},
-      {"pregunta": "¿Es obligatorio el preescolar en Colombia?", "respuesta": "Solo el grado transición es obligatorio. Prejardín y jardín son opcionales, aunque se discute un proyecto para ampliar la educación obligatoria a los tres grados del preescolar."},
-      {"pregunta": "¿Mi hijo necesita haber hecho jardín para entrar a transición?", "respuesta": "No. La norma prohíbe exigir prejardín o jardín como requisito para ingresar al grado de transición."},
-      {"pregunta": "¿Un jardín puede hacerle examen de admisión a mi hijo?", "respuesta": "No debería. El ingreso a los grados del preescolar no puede condicionarse a pruebas de admisión ni a exámenes psicológicos o de conocimientos."}
+      {
+        "pregunta": "¿A qué edad entra un niño a prejardín en Colombia?",
+        "respuesta": "La edad de referencia para prejardín es 3 años; para jardín, 4 años, y para transición, 5 años. Primero de primaria se recomienda a los 6 años."
+      },
+      {
+        "pregunta": "¿Es obligatorio el preescolar en Colombia?",
+        "respuesta": "Solo el grado transición es obligatorio. Prejardín y jardín son opcionales, aunque se discute un proyecto para ampliar la educación obligatoria a los tres grados del preescolar."
+      },
+      {
+        "pregunta": "¿Mi hijo necesita haber hecho jardín para entrar a transición?",
+        "respuesta": "No. La norma prohíbe exigir prejardín o jardín como requisito para ingresar al grado de transición."
+      },
+      {
+        "pregunta": "¿Un jardín puede hacerle examen de admisión a mi hijo?",
+        "respuesta": "No debería. El ingreso a los grados del preescolar no puede condicionarse a pruebas de admisión ni a exámenes psicológicos o de conocimientos."
+      }
     ],
     "fuentes": [
-      {"titulo": "Decreto 2247 de 1997 — Función Pública", "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=1221"},
-      {"titulo": "Concepto 188733 de 2019 del Ministerio de Educación sobre la edad de ingreso", "url": "https://www.ambitojuridico.com/sites/default/files/BancoMedios/Archivos/cpto-188733-19.pdf"},
-      {"titulo": "Ministerio de Educación — Condiciones de calidad para la educación inicial (2025)", "url": "https://www.mineducacion.gov.co/1780/w3-article-426052.html"},
-      {"titulo": "El País — Colombia podría pasar de 10 a 14 años de educación obligatoria (2026)", "url": "https://www.elpais.com.co/colombia/colombia-podria-pasar-de-10-a-14-anos-de-educacion-obligatoria-asi-cambiaria-el-sistema-escolar-1337.html"},
-      {"titulo": "OPS/OMS — Para crecer sanos, los niños tienen que pasar menos tiempo sentados y jugar más (2019)", "url": "https://www.paho.org/es/noticias/24-4-2019-para-crecer-sanos-ninos-tienen-que-pasar-menos-tiempo-sentados-jugar-mas"}
+      {
+        "titulo": "Decreto 2247 de 1997 — Función Pública",
+        "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=1221"
+      },
+      {
+        "titulo": "Concepto 188733 de 2019 del Ministerio de Educación sobre la edad de ingreso",
+        "url": "https://www.ambitojuridico.com/sites/default/files/BancoMedios/Archivos/cpto-188733-19.pdf"
+      },
+      {
+        "titulo": "Ministerio de Educación — Condiciones de calidad para la educación inicial (2025)",
+        "url": "https://www.mineducacion.gov.co/1780/w3-article-426052.html"
+      },
+      {
+        "titulo": "El País — Colombia podría pasar de 10 a 14 años de educación obligatoria (2026)",
+        "url": "https://www.elpais.com.co/colombia/colombia-podria-pasar-de-10-a-14-anos-de-educacion-obligatoria-asi-cambiaria-el-sistema-escolar-1337.html"
+      },
+      {
+        "titulo": "OPS/OMS — Para crecer sanos, los niños tienen que pasar menos tiempo sentados y jugar más (2019)",
+        "url": "https://www.paho.org/es/noticias/24-4-2019-para-crecer-sanos-ninos-tienen-que-pasar-menos-tiempo-sentados-jugar-mas"
+      }
     ]
   },
   {
@@ -33,7 +130,13 @@
     "resumen": "Analizamos los factores sociales, económicos y culturales que influyen en la reducción de la tasa de natalidad en nuestro país y sus implicaciones futuras.",
     "categoria": "sociedad",
     "minutos": 5,
-    "palabras_clave": ["natalidad", "colombia", "educación", "economía", "población"],
+    "palabras_clave": [
+      "natalidad",
+      "colombia",
+      "educación",
+      "economía",
+      "población"
+    ],
     "existente": true
   },
   {
@@ -45,7 +148,12 @@
     "resumen": "Nos complace dar la bienvenida a nuestro nuevo blog educativo. Aquí encontrarás contenido valioso para fortalecer la educación y el vínculo entre familias y docentes.",
     "categoria": "noticias",
     "minutos": 2,
-    "palabras_clave": ["bienvenida", "blog", "familias", "docentes"],
+    "palabras_clave": [
+      "bienvenida",
+      "blog",
+      "familias",
+      "docentes"
+    ],
     "existente": true
   }
 ]
