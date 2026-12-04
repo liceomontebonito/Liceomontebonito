@@ -101,6 +101,7 @@ def jsonld(obj):
 
 def barra_sitio(activo="blog"):
     enlaces = [("inicio", "/index.html", "Inicio"), ("blog", "/blog/index.html", "Blog"),
+               ("matriculas", "/matriculas.html", "Matrículas 2027"),
                ("club", "/club-de-ciencia.html", "Club de Ciencia"),
                ("escuela", "/escuela-de-padres/index.html", "Escuela de Padres"),
                ("contacto", "/contacto.html", "Contacto")]
@@ -253,7 +254,7 @@ def pagina_articulo(a, arts):
         <h2>¿Buscas jardín infantil en Dosquebradas o Pereira?</h2>
         <p>En el Liceo Psicopedagógico Montebonito acompañamos a niños de 3 a 5 años con un enfoque psicopedagógico, grupos pequeños y jornadas de mañana o tarde.</p>
         <a href="https://wa.me/{WHATSAPP}?text={quote('Hola, leí el blog y quiero información sobre el Liceo Montebonito', safe='')}" rel="noopener" target="_blank">💬 Escríbenos por WhatsApp</a>
-        <a href="/contacto.html">📍 Ver contacto y ubicación</a>
+        <a href="/matriculas.html">🎒 Ver matrículas 2027</a>
       </section>
 
       <div class="autor">
