@@ -1,5 +1,71 @@
 [
   {
+    "slug": "2026-12-04-regalos-de-navidad-ninos-3-a-5-anos",
+    "fecha": "2026-12-04",
+    "titulo": "¿Qué regalar en Navidad a un niño de 3 a 5 años? Ideas seguras y sin exceso",
+    "titulo_seo": "Regalos de Navidad para niños de 3 a 5 años: ideas seguras",
+    "emoji": "🎁",
+    "descripcion": "Regalos de Navidad para niños de 3 a 5 años: qué juguetes recomiendan los pediatras, por qué menos es más y cómo elegir juguetes seguros.",
+    "resumen": "Ideas de regalos de Navidad que favorecen el juego y el desarrollo en preescolar, por qué conviene regalar pocos juguetes y cómo comprarlos seguros (sin pólvora).",
+    "categoria": "familia",
+    "minutos": 7,
+    "palabras_clave": [
+      "regalos de Navidad niños",
+      "juguetes niños 3 a 5 años",
+      "juguetes seguros",
+      "qué regalar a un niño de 3 años",
+      "menos juguetes más juego",
+      "pólvora y niños",
+      "Navidad en familia",
+      "jardín infantil Dosquebradas",
+      "crianza Pereira"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué juguete regalar a un niño de 4 años?",
+        "respuesta": "Juguetes abiertos que se puedan usar de muchas formas: bloques, disfraces, cocinitas, títeres, material de arte, rompecabezas sencillos, pelotas y cuentos ilustrados."
+      },
+      {
+        "pregunta": "¿Cuántos regalos debe recibir un niño en Navidad?",
+        "respuesta": "No hay una cifra exacta, pero la investigación sugiere que con menos juguetes los niños juegan más tiempo y de forma más creativa. Uno o dos regalos bien pensados suelen ser suficientes."
+      },
+      {
+        "pregunta": "¿Cómo saber si un juguete es seguro?",
+        "respuesta": "Revisa que la etiqueta indique edad mínima, advertencias y fabricante; que las piezas no se desprendan ni quepan en la boca de un niño pequeño; y que las pilas queden bajo tornillo. Compra en establecimientos de confianza."
+      },
+      {
+        "pregunta": "¿Es buena idea regalarle una tableta a un niño de preescolar?",
+        "respuesta": "No se recomienda. La AAP aconseja menos de una hora diaria de pantallas después del año de edad y, en menores de 5 años, siempre con contenido adecuado y un adulto presente."
+      },
+      {
+        "pregunta": "¿Las chispitas o luces de bengala son seguras para los niños?",
+        "respuesta": "No. Ninguna pólvora es segura para los niños, ni siquiera para mirar: la mayoría de los lesionados en Colombia son espectadores. Mantenlos lejos de los artefactos y de sus residuos."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "HealthyChildren.org (AAP) — Los mejores juguetes vuelven a lo básico (2018)",
+        "url": "https://www.healthychildren.org/Spanish/news/Paginas/Best-Toys-Go-Back-To-The-Basics.aspx"
+      },
+      {
+        "titulo": "HealthyChildren.org (AAP) — Cómo comprar juguetes seguros",
+        "url": "https://www.healthychildren.org/Spanish/safety-prevention/at-home/Paginas/how-to-buy-safe-toys.aspx"
+      },
+      {
+        "titulo": "Universidad de Toledo — Fewer toys lead to richer play experiences (Infant Behavior and Development)",
+        "url": "https://news.utoledo.edu/index.php/12_18_2017/fewer-toys-lead-to-richer-play-experiences-ut-researchers-find"
+      },
+      {
+        "titulo": "Secretaría Distrital de Salud de Bogotá — Compremos juguetes seguros en Navidad",
+        "url": "https://bogota.gov.co/mi-ciudad/salud/recomendaciones-de-seguridad-al-comprar-juguetes-para-ninos-navidad"
+      },
+      {
+        "titulo": "RTVC Noticias — Primer reporte de Minsalud de quemados por pólvora, diciembre de 2026",
+        "url": "https://www.rtvcnoticias.com/colombia/quemados-polvora-primero-diciembre"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-03-tiempo-de-pantalla-ninos-3-a-5-anos",
     "fecha": "2026-12-03",
     "titulo": "¿Cuánto tiempo de pantalla es recomendable para un niño de 3 a 5 años?",
