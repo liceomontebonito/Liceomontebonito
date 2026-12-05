@@ -1,5 +1,71 @@
 [
   {
+    "slug": "2026-12-05-rabietas-ninos-3-a-5-anos",
+    "fecha": "2026-12-05",
+    "titulo": "Rabietas en niños de 3 a 5 años: ¿por qué ocurren y cómo manejarlas con calma?",
+    "titulo_seo": "Rabietas en niños de 3 a 5 años: qué hacer y cuándo consultar",
+    "emoji": "😤",
+    "descripcion": "Rabietas en niños de 3 a 5 años: por qué ocurren, cómo prevenirlas, qué hacer durante y después del berrinche y qué señales indican que debes consultar.",
+    "resumen": "Por qué los niños de preescolar tienen berrinches, estrategias prácticas para prevenirlos y acompañarlos con calma y firmeza, y las señales que indican que conviene consultar a un profesional.",
+    "categoria": "desarrollo",
+    "minutos": 7,
+    "palabras_clave": [
+      "rabietas en niños",
+      "berrinches niños 3 años",
+      "pataletas preescolar",
+      "cómo manejar una rabieta",
+      "regulación emocional infantil",
+      "límites sin gritar",
+      "crianza respetuosa",
+      "jardín infantil Dosquebradas",
+      "psicopedagogía Pereira"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Es normal que un niño de 3 años haga berrinches?",
+        "respuesta": "Sí. Las rabietas son más frecuentes entre los 2 y los 4 años y hacen parte del desarrollo normal, porque el niño todavía está aprendiendo a regular sus emociones y a expresarlas con palabras."
+      },
+      {
+        "pregunta": "¿A qué edad desaparecen las rabietas?",
+        "respuesta": "Suelen disminuir después de los 3 años y son muy poco frecuentes después de los 5. Si empeoran después de los 4 años o siguen siendo frecuentes a los 5, conviene consultar."
+      },
+      {
+        "pregunta": "¿Debo ignorar una rabieta?",
+        "respuesta": "Puedes no darle lo que pide, pero acompáñalo con calma. Nunca ignores conductas peligrosas: si golpea, muerde, lanza objetos o corre hacia la calle, detenlo de inmediato con firmeza y sin violencia."
+      },
+      {
+        "pregunta": "¿Cuánto debe durar un tiempo de calma?",
+        "respuesta": "Como referencia, Mayo Clinic sugiere más o menos un minuto por cada año de edad, en un lugar seguro y tranquilo, y siempre acompañado de elogios y límites coherentes."
+      },
+      {
+        "pregunta": "¿Cuándo llevar al niño al pediatra por las rabietas?",
+        "respuesta": "Si las rabietas suelen durar más de 15 minutos, ocurren varias veces al día, se hace daño o lastima a otros, contiene la respiración hasta desmayarse o empeoran después de los 4 años."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "HealthyChildren.org (AAP) — Rabietas o berrinches",
+        "url": "https://www.healthychildren.org/Spanish/family-life/family-dynamics/communication-discipline/Paginas/Temper-Tantrums.aspx"
+      },
+      {
+        "titulo": "Manual MSD (versión para el público) — Rabietas",
+        "url": "https://www.msdmanuals.com/es/hogar/salud-infantil/problemas-de-comportamiento-en-niños/rabietas"
+      },
+      {
+        "titulo": "Mayo Clinic — Berrinches en niños pequeños: cómo mantener la paz",
+        "url": "https://www.mayoclinic.org/es/healthy-lifestyle/infant-and-toddler-health/in-depth/tantrum/art-20047845"
+      },
+      {
+        "titulo": "UNICEF Uruguay — Nueve claves para los berrinches y las rabietas a partir de 1 año",
+        "url": "https://www.unicef.org/uruguay/crianza/primeros-anos/diez-claves-para-los-berrinches-y-las-rabietas-partir-de-1-ano"
+      },
+      {
+        "titulo": "En Familia (Asociación Española de Pediatría) — Rabietas: comprender para poder acompañar",
+        "url": "https://enfamilia.aeped.es/printpdf/edades-etapas/rabietas-comprender-para-poder-acompanar"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-04-regalos-de-navidad-ninos-3-a-5-anos",
     "fecha": "2026-12-04",
     "titulo": "¿Qué regalar en Navidad a un niño de 3 a 5 años? Ideas seguras y sin exceso",
