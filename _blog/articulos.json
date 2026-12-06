@@ -1,5 +1,75 @@
 [
   {
+    "slug": "2026-12-06-leer-en-voz-alta-ninos-3-a-5-anos",
+    "fecha": "2026-12-06",
+    "titulo": "Leer en voz alta a niños de 3 a 5 años: ¿por qué es tan importante y cómo hacerlo?",
+    "titulo_seo": "Leer en voz alta a niños de 3 a 5 años: beneficios y consejos",
+    "emoji": "📚",
+    "descripcion": "Leer en voz alta a niños de 3 a 5 años: beneficios según expertos, cuánto tiempo leer, cómo hacer preguntas, qué libros elegir y qué hacer si no le interesa.",
+    "resumen": "Por qué la lectura compartida apoya el lenguaje, la atención y la preparación para el colegio, y cómo convertir el cuento de cada noche en una conversación que tu hijo disfrute.",
+    "categoria": "educacion",
+    "minutos": 7,
+    "palabras_clave": [
+      "leer en voz alta a niños",
+      "lectura en preescolar",
+      "lectura dialógica",
+      "cuentos para niños de 3 a 5 años",
+      "hábito de lectura infantil",
+      "desarrollo del lenguaje",
+      "qué libros leer a mi hijo",
+      "jardín infantil Dosquebradas",
+      "psicopedagogía Pereira"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Cuánto tiempo al día debo leerle a mi hijo de 3 a 5 años?",
+        "respuesta": "UNICEF indica que entre 10 y 15 minutos diarios bastan para mantener el interés de los niños pequeños. La AAP sugiere dedicar de 20 a 30 minutos a los libros en la rutina de la noche, con el televisor apagado. Lo más importante es la constancia."
+      },
+      {
+        "pregunta": "¿Hasta qué edad se recomienda leerles en voz alta?",
+        "respuesta": "La Academia Americana de Pediatría recomienda la lectura compartida desde el nacimiento y por lo menos hasta el kínder, aunque leer juntos sigue siendo valioso incluso cuando el niño ya aprendió a leer."
+      },
+      {
+        "pregunta": "¿Qué es la lectura dialógica?",
+        "respuesta": "Es una forma de leer en la que el adulto hace preguntas, escucha y amplía lo que dice el niño, para que él participe activamente y poco a poco cuente la historia. Ayuda a mejorar la expresión oral y el vocabulario."
+      },
+      {
+        "pregunta": "¿Es malo que mi hijo pida siempre el mismo cuento?",
+        "respuesta": "No. La repetición le da seguridad, le permite anticipar lo que viene y le ayuda a fijar palabras nuevas. Puedes aprovecharla pidiéndole que complete frases o que te cuente él la historia."
+      },
+      {
+        "pregunta": "¿Sirven los cuentos en el celular o la tableta?",
+        "respuesta": "La AAP recomienda priorizar los libros impresos, porque las pantallas suelen ser más pasivas. Si usas un cuento digital o un audiolibro, hazlo junto a tu hijo y conversen sobre lo que ven y escuchan."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "HealthyChildren.org (AAP) — Cómo compartir libros con su hijo en edad preescolar",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/preschool/Paginas/How-to-Share-Books-with-Your-Preschooler.aspx"
+      },
+      {
+        "titulo": "HealthyChildren.org (AAP) — Más allá de la alfabetización: la lectura compartida desde la infancia ofrece beneficios para toda la vida",
+        "url": "https://www.healthychildren.org/Spanish/news/Paginas/beyond-literacy-shared-reading-starting-in-infancy-offers-lifelong-benefits.aspx"
+      },
+      {
+        "titulo": "UNICEF — Cómo lograr que tu hijo se aficione a la lectura",
+        "url": "https://www.unicef.org/parenting/es/cuidado-infantil/como-lograr-que-tu-hijo-se-aficione-lectura"
+      },
+      {
+        "titulo": "KidsHealth (Nemours) — Leer con su hijo en edad preescolar",
+        "url": "https://kidshealth.org/CHW/es/parents/reading-preschool.html"
+      },
+      {
+        "titulo": "Reading Rockets — Lectura dialógica: hablando juntos sobre los libros",
+        "url": "https://Www.readingrockets.org/sites/default/files/2023-06/33854-es.pdf"
+      },
+      {
+        "titulo": "ICBF — Primeros pasos de 0 a 5 años",
+        "url": "https://www.icbf.gov.co/primeros-pasos-0-5-anos"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-05-rabietas-ninos-3-a-5-anos",
     "fecha": "2026-12-05",
     "titulo": "Rabietas en niños de 3 a 5 años: ¿por qué ocurren y cómo manejarlas con calma?",
