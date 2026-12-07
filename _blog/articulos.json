@@ -1,5 +1,75 @@
 [
   {
+    "slug": "2026-12-07-cuantas-horas-debe-dormir-nino-3-a-5-anos",
+    "fecha": "2026-12-07",
+    "titulo": "¿Cuántas horas debe dormir un niño de 3 a 5 años? Guía para crear una rutina de sueño",
+    "titulo_seo": "Cuántas horas debe dormir un niño de 3 a 5 años: guía y rutina",
+    "emoji": "🌙",
+    "descripcion": "Cuántas horas debe dormir un niño de 3 a 5 años según la OMS y pediatras, cómo crear una rutina de sueño, siestas, pesadillas y cuándo consultar.",
+    "resumen": "Lo que recomiendan la OMS y la Academia Americana de Pediatría sobre el sueño en preescolar, con una rutina sencilla para aplicar en casa y consejos para no perderla en vacaciones.",
+    "categoria": "familia",
+    "minutos": 7,
+    "palabras_clave": [
+      "cuántas horas debe dormir un niño de 3 a 5 años",
+      "rutina de sueño infantil",
+      "sueño en preescolar",
+      "siesta niños 3 años",
+      "pesadillas y terrores nocturnos",
+      "hora de dormir niños",
+      "sueño en vacaciones",
+      "jardín infantil Dosquebradas",
+      "psicopedagogía Pereira"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Cuántas horas debe dormir un niño de 3 a 5 años?",
+        "respuesta": "Entre 10 y 13 horas en 24 horas, incluida la siesta. Es la recomendación de la Academia Americana de Medicina del Sueño, respaldada por la AAP, y coincide con las directrices de la OMS para niños de 3 y 4 años."
+      },
+      {
+        "pregunta": "¿A qué hora debe acostarse un niño de preescolar?",
+        "respuesta": "Depende de la hora a la que se levanta. Si se despierta a las 6:30 a. m. y ya no hace siesta, lo ideal es que esté dormido entre las 7:30 y las 8:30 p. m. Lo más importante es mantener horarios regulares."
+      },
+      {
+        "pregunta": "¿Es normal que mi hijo de 4 años ya no quiera hacer siesta?",
+        "respuesta": "Sí. Muchos niños dejan la siesta en la etapa preescolar. Si ya no la hace, conviene darle un rato de calma en la tarde, como mirar libros o escuchar música suave."
+      },
+      {
+        "pregunta": "¿Debo despertar a mi hijo durante un terror nocturno?",
+        "respuesta": "No. Según HealthyChildren.org (AAP), lo indicado es mantener la calma, evitar que se haga daño y esperar: por lo general se tranquiliza y vuelve a dormir en pocos minutos, y no recuerda el episodio."
+      },
+      {
+        "pregunta": "¿Cuándo debo consultar al pediatra por el sueño de mi hijo?",
+        "respuesta": "Si ronca con frecuencia, hace pausas al respirar, tiene pesadillas más de una vez por semana, terrores nocturnos repetidos o se le ve muy cansado durante el día aunque duerma lo suficiente."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "OPS/OMS — Para crecer sanos, los niños tienen que pasar menos tiempo sentados y jugar más",
+        "url": "https://www.paho.org/es/noticias/24-4-2019-para-crecer-sanos-ninos-tienen-que-pasar-menos-tiempo-sentados-jugar-mas"
+      },
+      {
+        "titulo": "HealthyChildren.org (AAP) — La AAP respalda las pautas sobre el sueño infantil",
+        "url": "https://www.healthychildren.org/Spanish/news/Paginas/AAP-Supports-Childhood-Sleep-Guidelines.aspx"
+      },
+      {
+        "titulo": "KidsHealth (Nemours) — ¿Cuánto necesitan dormir los niños de preescolar?",
+        "url": "https://kidshealth.org/CHW/es/parents/sleep-preschool.html"
+      },
+      {
+        "titulo": "HealthyChildren.org (AAP) — Pesadillas y terrores nocturnos en preescolares",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/preschool/Paginas/Nightmares-and-Night-Terrors.aspx"
+      },
+      {
+        "titulo": "KidsHealth (Nemours) — Pesadillas",
+        "url": "https://kidshealth.org/CHW/es/parents/nightmares.html"
+      },
+      {
+        "titulo": "Mayo Clinic — Apnea del sueño pediátrica",
+        "url": "https://www.mayoclinic.org/es/diseases-conditions/pediatric-sleep-apnea/symptoms-causes/syc-20376196"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-06-leer-en-voz-alta-ninos-3-a-5-anos",
     "fecha": "2026-12-06",
     "titulo": "Leer en voz alta a niños de 3 a 5 años: ¿por qué es tan importante y cómo hacerlo?",
