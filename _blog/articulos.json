@@ -1,5 +1,75 @@
 [
   {
+    "slug": "2026-12-08-desarrollo-del-lenguaje-ninos-3-a-5-anos",
+    "fecha": "2026-12-08",
+    "titulo": "Desarrollo del lenguaje en niños de 3 a 5 años: ¿qué es normal a cada edad?",
+    "titulo_seo": "Desarrollo del lenguaje en niños de 3 a 5 años: qué es normal",
+    "emoji": "🗣️",
+    "descripcion": "Desarrollo del lenguaje en niños de 3 a 5 años: qué es normal a cada edad según los CDC y ASHA, cómo estimularlo en casa y cuándo consultar a fonoaudiología.",
+    "resumen": "Los indicadores de comunicación que alcanzan la mayoría de los niños a los 3, 4 y 5 años, qué hacer si tu hijo repite palabras y actividades sencillas para estimular el lenguaje en casa.",
+    "categoria": "desarrollo",
+    "minutos": 7,
+    "palabras_clave": [
+      "desarrollo del lenguaje en niños de 3 a 5 años",
+      "cómo habla un niño de 4 años",
+      "estimular el lenguaje en casa",
+      "tartamudez en preescolares",
+      "retraso del lenguaje",
+      "fonoaudiología infantil",
+      "niños bilingües",
+      "jardín infantil Dosquebradas",
+      "psicopedagogía Pereira"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Cuántas palabras debe usar en una frase un niño de 4 años?",
+        "respuesta": "Según los CDC, a los 4 años la mayoría de los niños forma oraciones de 4 palabras o más y puede contar algo que le pasó durante el día."
+      },
+      {
+        "pregunta": "¿Es normal que mi hijo de 3 años no pronuncie bien todos los sonidos?",
+        "respuesta": "Sí. Algunos sonidos, como la r, la l o la s, se aprenden más tarde. Lo importante es que a los 3 años otras personas le entiendan la mayor parte del tiempo."
+      },
+      {
+        "pregunta": "¿Es normal que un niño de preescolar repita palabras al hablar?",
+        "respuesta": "Con frecuencia sí. La AAP indica que cerca del 5 % de los niños tiene problemas de fluidez entre los 2 años y medio y los 5. Consulta si repite o alarga sonidos con tensión o si hay antecedentes familiares de tartamudez."
+      },
+      {
+        "pregunta": "¿Hablarle en dos idiomas retrasa el lenguaje de mi hijo?",
+        "respuesta": "ASHA recomienda hablarle en los idiomas en que te sientas más cómodo y aclara que mezclar idiomas es normal en niños que aprenden dos lenguas."
+      },
+      {
+        "pregunta": "¿Cuándo debo llevar a mi hijo a fonoaudiología?",
+        "respuesta": "Si no alcanza uno o más indicadores de su edad, si pierde habilidades que ya tenía o si algo te preocupa. Habla con el pediatra, que puede remitirlo a fonoaudiología y pedir una prueba de audición."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "CDC — Indicadores del desarrollo a los 3 años",
+        "url": "https://www.cdc.gov/act-early/es/milestones/3-years.html"
+      },
+      {
+        "titulo": "CDC — Indicadores del desarrollo a los 4 años",
+        "url": "https://www.cdc.gov/act-early/es/milestones/4-years.html"
+      },
+      {
+        "titulo": "CDC — Indicadores del desarrollo a los 5 años",
+        "url": "https://www.cdc.gov/act-early/es/milestones/5-years.html"
+      },
+      {
+        "titulo": "NIDCD — Etapas del desarrollo del habla y el lenguaje",
+        "url": "https://www.nidcd.nih.gov/es/espanol/etapas-del-desarrollo-del-habla-y-el-lenguaje"
+      },
+      {
+        "titulo": "ASHA — Communication Milestones: 3 to 4 Years",
+        "url": "https://www.asha.org/public/developmental-milestones/communication-milestones-3-to-4-years/"
+      },
+      {
+        "titulo": "HealthyChildren.org (AAP) — La tartamudez en los niños pequeños y en edad preescolar",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/toddler/Paginas/Stuttering-in-Toddlers-Preschoolers.aspx"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-07-cuantas-horas-debe-dormir-nino-3-a-5-anos",
     "fecha": "2026-12-07",
     "titulo": "¿Cuántas horas debe dormir un niño de 3 a 5 años? Guía para crear una rutina de sueño",
