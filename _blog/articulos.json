@@ -1,5 +1,70 @@
 [
   {
+    "slug": "2026-12-09-como-poner-limites-sin-gritar-ninos-3-a-5-anos",
+    "fecha": "2026-12-09",
+    "titulo": "¿Cómo poner límites sin gritar a un niño de 3 a 5 años? Guía práctica para la casa",
+    "titulo_seo": "Poner límites sin gritar a niños de 3 a 5 años: guía práctica",
+    "emoji": "🤝",
+    "descripcion": "Cómo poner límites sin gritar a niños de 3 a 5 años: 9 estrategias de la AAP, UNICEF y los CDC, frases útiles y qué dice la Ley 2089 de 2021 en Colombia.",
+    "resumen": "Por qué los gritos no funcionan, nueve estrategias para poner reglas firmes y cariñosas en casa y qué hacer cuando sientes que vas a perder la paciencia.",
+    "categoria": "familia",
+    "minutos": 7,
+    "palabras_clave": [
+      "poner límites sin gritar",
+      "cómo poner límites a un niño de 3 años",
+      "disciplina positiva preescolar",
+      "crianza sin gritos",
+      "tiempo fuera niños",
+      "Ley 2089 de 2021 castigo físico",
+      "escuela de padres Dosquebradas",
+      "jardín infantil Pereira"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Es malo gritarle a un niño pequeño?",
+        "respuesta": "La AAP explica que gritar o usar palabras que avergüenzan no funciona y causa daño; la disciplina verbal severa se ha asociado con más problemas de conducta y síntomas de depresión en la adolescencia."
+      },
+      {
+        "pregunta": "¿Cuánto debe durar el tiempo fuera para un niño de 4 años?",
+        "respuesta": "La AAP propone como regla general un minuto por cada año de edad, es decir, unos 4 minutos, en un lugar tranquilo y seguro."
+      },
+      {
+        "pregunta": "¿Qué hago si mi hijo no obedece a la primera?",
+        "respuesta": "Acércate, míralo a los ojos y da la instrucción en positivo. Si no cumple, advierte una sola vez la consecuencia con voz tranquila y, si se repite la conducta, aplícala sin enojo."
+      },
+      {
+        "pregunta": "¿Está prohibido el castigo físico en Colombia?",
+        "respuesta": "Sí. La Ley 2089 de 2021 prohíbe el castigo físico, los tratos crueles, humillantes o degradantes y cualquier tipo de violencia contra niñas, niños y adolescentes, también por parte de cuidadores."
+      },
+      {
+        "pregunta": "¿Qué hago si ya le grité a mi hijo?",
+        "respuesta": "Tómate un momento para calmarte, luego pídele disculpas y explícale cómo vas a manejar la situación la próxima vez, como recomienda la AAP."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "HealthyChildren.org (AAP) — ¿Cuál es la mejor forma de disciplinar a mi hijo?",
+        "url": "https://www.healthychildren.org/Spanish/family-life/family-dynamics/communication-discipline/Paginas/Disciplining-Your-Child.aspx"
+      },
+      {
+        "titulo": "UNICEF Uruguay — ¿Cómo poner límites a niños de 3 a 5 años sin violencia?",
+        "url": "https://www.unicef.org/uruguay/crianza/primeros-anos/como-poner-limites-ninos-de-3-5-anos-sin-violencia"
+      },
+      {
+        "titulo": "UNICEF — Crianza positiva: cómo disciplinar a tu hijo de manera inteligente y saludable",
+        "url": "https://www.unicef.org/es/crianza/crianza-positiva-como-disciplinar-tu-hijo-de-manera-inteligente-y-saludable"
+      },
+      {
+        "titulo": "CDC — Consejos para la crianza positiva: niños en edad prescolar (de 3 a 5 años)",
+        "url": "https://www.cdc.gov/child-development/es/positive-parenting-tips/consejos-para-la-crianza-positiva-ninos-en-edad-prescolar-de-3-a-5-anos.html"
+      },
+      {
+        "titulo": "Ley 2089 de 2021 — Régimen Legal de Bogotá",
+        "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=112599"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-08-desarrollo-del-lenguaje-ninos-3-a-5-anos",
     "fecha": "2026-12-08",
     "titulo": "Desarrollo del lenguaje en niños de 3 a 5 años: ¿qué es normal a cada edad?",
