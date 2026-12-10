@@ -1,5 +1,74 @@
 [
   {
+    "slug": "2026-12-10-polvora-y-ninos-prevenir-quemaduras-navidad",
+    "fecha": "2026-12-10",
+    "titulo": "Pólvora y niños: ¿cómo prevenir quemaduras en Navidad y Año Nuevo?",
+    "titulo_seo": "Pólvora y niños: cómo prevenir quemaduras en Navidad",
+    "emoji": "🎆",
+    "descripcion": "Pólvora y niños de 3 a 5 años: cifras de Minsalud, qué dice la Ley 670 de 2001, 8 consejos para prevenir quemaduras y primeros auxilios en casa.",
+    "resumen": "Por qué la pólvora es tan peligrosa para los niños pequeños, qué hacer si ocurre una quemadura y cómo celebrar diciembre sin ella.",
+    "categoria": "sociedad",
+    "minutos": 7,
+    "palabras_clave": [
+      "pólvora y niños",
+      "quemaduras por pólvora en niños",
+      "prevenir quemaduras en Navidad",
+      "primeros auxilios quemaduras niños",
+      "Ley 670 de 2001",
+      "navidad sin pólvora",
+      "jardín infantil Dosquebradas",
+      "pólvora Risaralda"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Cuántos niños se quemaron con pólvora en Colombia la temporada pasada?",
+        "respuesta": "Según el Ministerio de Salud y el INS, en la temporada 2024-2025 hubo 1.354 lesionados por pólvora, de los cuales 405 eran menores de 18 años."
+      },
+      {
+        "pregunta": "¿Las luces de bengala son seguras para niños pequeños?",
+        "respuesta": "No. Su punta puede llegar a cerca de 1.000 °C y UNICEF recomienda no dárselas a niños menores de cinco años."
+      },
+      {
+        "pregunta": "¿Qué hago si mi hijo se quema con pólvora?",
+        "respuesta": "Enfría la zona con agua fresca corriente al menos 20 minutos, no uses hielo ni remedios caseros, cúbrela con un paño limpio y llévalo de inmediato a urgencias."
+      },
+      {
+        "pregunta": "¿Es ilegal venderle pólvora a un menor de edad en Colombia?",
+        "respuesta": "Sí. La Ley 670 de 2001 prohíbe vender artículos pirotécnicos, fuegos artificiales y globos a menores de edad y a personas en estado de embriaguez."
+      },
+      {
+        "pregunta": "¿Qué pasa si mi hijo se traga un tote?",
+        "respuesta": "Llévalo a urgencias de inmediato, aunque parezca estar bien: el fósforo blanco es tóxico y los síntomas pueden aparecer o volver después de una aparente mejoría."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Ministerio de Salud e INS — Circular externa 0037 de 2025 (vigilancia de lesiones por pólvora)",
+        "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/circular-externa-0037-de-2025.pdf"
+      },
+      {
+        "titulo": "Vanguardia — Colombia reporta 45 lesionados por pólvora y aumenta la preocupación por los menores de edad",
+        "url": "https://www.vanguardia.com/colombia/2026/12/02/colombia-reporta-45-lesionados-por-polvora-y-aumenta-la-preocupacion-por-los-menores-de-edad/"
+      },
+      {
+        "titulo": "Ley 670 de 2001 — Régimen Legal de Bogotá",
+        "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=4160"
+      },
+      {
+        "titulo": "ICBF — Pólvora",
+        "url": "https://www.icbf.gov.co/polvora"
+      },
+      {
+        "titulo": "UNICEF — Quemaduras y lesiones relacionadas con el fuego",
+        "url": "https://www.unicef.org/parenting/es/seguridad/quemaduras-lesiones-relacionadas-con-fuego"
+      },
+      {
+        "titulo": "HealthyChildren.org (AAP) — Tratamiento y prevención de quemaduras",
+        "url": "https://www.healthychildren.org/Spanish/health-issues/injuries-emergencies/paginas/treating-and-preventing-burns.aspx"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-09-como-poner-limites-sin-gritar-ninos-3-a-5-anos",
     "fecha": "2026-12-09",
     "titulo": "¿Cómo poner límites sin gritar a un niño de 3 a 5 años? Guía práctica para la casa",
