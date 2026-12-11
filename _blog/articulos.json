@@ -1,5 +1,74 @@
 [
   {
+    "slug": "2026-12-11-tareas-de-la-casa-ninos-3-a-5-anos-autonomia",
+    "fecha": "2026-12-11",
+    "titulo": "¿Qué tareas de la casa puede hacer un niño de 3 a 5 años? Guía de autonomía por edad",
+    "titulo_seo": "Tareas de la casa para niños de 3 a 5 años: guía por edad",
+    "emoji": "🧺",
+    "descripcion": "Tareas de la casa para niños de 3 a 5 años: lista por edad, beneficios para su autonomía y 8 consejos de la AAP y los CDC para que colabore sin peleas.",
+    "resumen": "Qué tareas sencillas puede asumir tu hijo a los 3, 4 y 5 años, por qué fortalecen su autonomía y cómo enseñárselas con paciencia y sin exigir perfección.",
+    "categoria": "educacion",
+    "minutos": 7,
+    "palabras_clave": [
+      "tareas de la casa para niños",
+      "tareas por edad niños 3 a 5 años",
+      "autonomía infantil",
+      "responsabilidades niños preescolar",
+      "cómo enseñar a los niños a ayudar en casa",
+      "independencia en niños pequeños",
+      "jardín infantil Dosquebradas",
+      "crianza Risaralda"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿A qué edad puede un niño empezar a ayudar en las tareas de la casa?",
+        "respuesta": "Desde los 2 o 3 años puede hacer tareas sencillas, como guardar juguetes o llevar su ropa al cesto. La AACAP señala beneficios de incluir tareas en la rutina desde los 3 años."
+      },
+      {
+        "pregunta": "¿Qué tareas puede hacer un niño de 5 años?",
+        "respuesta": "Poner y levantar la mesa, juntar las medias iguales, tender su cama aunque no quede perfecta y ayudar a preparar comidas sencillas con supervisión."
+      },
+      {
+        "pregunta": "¿Debo darle dinero o premios por hacer tareas?",
+        "respuesta": "A esta edad funcionan mejor los elogios sinceros al esfuerzo y apoyos como un cuadro con calcomanías. La AAP recomienda elogiar el esfuerzo más que el resultado."
+      },
+      {
+        "pregunta": "¿Qué hago si mi hijo no quiere ayudar?",
+        "respuesta": "Empieza con una sola tarea, hazla con él al principio, conviértela en juego y mantenla a la misma hora cada día. Regañar o insistir constantemente no suele funcionar."
+      },
+      {
+        "pregunta": "¿Es peligroso que mi hijo ayude en la cocina?",
+        "respuesta": "Puede lavar frutas, revolver o untar, siempre con un adulto al lado y lejos de la estufa, los cuchillos y los productos de limpieza."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "HealthyChildren.org (AAP) — Tareas del hogar apropiadas para niños según su edad",
+        "url": "https://www.healthychildren.org/Spanish/family-life/family-dynamics/communication-discipline/Paginas/Chores-and-Responsibility.aspx"
+      },
+      {
+        "titulo": "AACAP — Chores and Children (Facts for Families)",
+        "url": "https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Chores_and_Children-125.aspx"
+      },
+      {
+        "titulo": "CDC — Indicadores del desarrollo a los 4 años",
+        "url": "https://www.cdc.gov/act-early/es/milestones/4-years.html"
+      },
+      {
+        "titulo": "CDC — Indicadores del desarrollo a los 5 años",
+        "url": "https://cdc.gov/act-early/es/milestones/5-years.html"
+      },
+      {
+        "titulo": "Raising Children Network — Chores for children",
+        "url": "https://raisingchildren.net.au/preschoolers/family-life/routines-rituals-rules/chores-for-children"
+      },
+      {
+        "titulo": "Ministerio de Educación Nacional — Referentes técnicos para la educación inicial (2017)",
+        "url": "https://www.mineducacion.gov.co/1780/articles-341880_recurso_1.pdf"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-10-polvora-y-ninos-prevenir-quemaduras-navidad",
     "fecha": "2026-12-10",
     "titulo": "Pólvora y niños: ¿cómo prevenir quemaduras en Navidad y Año Nuevo?",
