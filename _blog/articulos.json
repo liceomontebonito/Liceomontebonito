@@ -1,5 +1,74 @@
 [
   {
+    "slug": "2026-12-12-miedos-nocturnos-pesadillas-ninos-3-a-5-anos",
+    "fecha": "2026-12-12",
+    "titulo": "Miedos nocturnos en niños de 3 a 5 años: ¿pesadilla o terror nocturno y qué hacer?",
+    "titulo_seo": "Miedos nocturnos en niños de 3 a 5 años: qué hacer",
+    "emoji": "🌙",
+    "descripcion": "Miedos nocturnos en niños de 3 a 5 años: diferencia entre pesadillas y terrores nocturnos, qué hacer en cada caso y cuándo consultar al pediatra.",
+    "resumen": "Por qué aparecen los miedos de noche en preescolares, cómo distinguir una pesadilla de un terror nocturno y qué hacer en casa para que tu hijo vuelva a dormir tranquilo.",
+    "categoria": "desarrollo",
+    "minutos": 7,
+    "palabras_clave": [
+      "miedos nocturnos en niños",
+      "pesadillas en niños de 3 a 5 años",
+      "terrores nocturnos infantiles",
+      "miedo a la oscuridad niños",
+      "sueño infantil preescolar",
+      "cómo calmar a un niño después de una pesadilla",
+      "jardín infantil Dosquebradas",
+      "crianza Pereira"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Es normal que un niño de 3 años tenga pesadillas?",
+        "respuesta": "Sí. Según la AAP, las pesadillas son más frecuentes entre los 3 y los 12 años y, si son ocasionales, forman parte del desarrollo normal."
+      },
+      {
+        "pregunta": "¿Cuál es la diferencia entre una pesadilla y un terror nocturno?",
+        "respuesta": "En la pesadilla el niño se despierta asustado y la recuerda. En el terror nocturno grita o se agita en sueño profundo, no está realmente despierto y al día siguiente no recuerda nada."
+      },
+      {
+        "pregunta": "¿Debo despertar a mi hijo durante un terror nocturno?",
+        "respuesta": "No. Despertarlo suele confundirlo y alargar el episodio. Quédate cerca, mantén la calma y cuida que no se lastime."
+      },
+      {
+        "pregunta": "¿Puedo dejarle una luz encendida para dormir?",
+        "respuesta": "Sí. Una luz de noche tenue o la luz del pasillo puede darle seguridad si se despierta en la oscuridad."
+      },
+      {
+        "pregunta": "¿Cuándo debo consultar al pediatra por los miedos nocturnos?",
+        "respuesta": "Si las pesadillas ocurren más de una vez por semana, si no le dejan dormir lo suficiente, si los terrores nocturnos son frecuentes o duran meses, o si hay ronquidos o mucha ansiedad de día."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "HealthyChildren.org (AAP) — Pesadillas, terrores nocturnos y sonambulismo",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/preschool/Paginas/Nightmares-and-Night-Terrors.aspx"
+      },
+      {
+        "titulo": "HealthyChildren.org (AAP) — Miedos y fobias en los niños: cómo pueden ayudar los padres",
+        "url": "https://www.healthychildren.org/Spanish/health-issues/conditions/emotional-problems/Paginas/Understanding-Childhood-Fears-and-Anxieties.aspx"
+      },
+      {
+        "titulo": "KidsHealth — Las pesadillas (para padres)",
+        "url": "https://kidshealth.org/CHW/es/parents/nightmares.html"
+      },
+      {
+        "titulo": "Raising Children Network — Night terrors (preschoolers)",
+        "url": "https://raisingchildren.net.au/preschoolers/sleep/nightmares-night-terrors-sleepwalking/night-terrors"
+      },
+      {
+        "titulo": "Raising Children Network — Nightmares (preschoolers)",
+        "url": "https://raisingchildren.net.au/preschoolers/sleep/nightmares-night-terrors-sleepwalking/nightmares"
+      },
+      {
+        "titulo": "Manual Merck (versión para el público) — Problemas del sueño en niños",
+        "url": "https://www.merckmanuals.com/es-us/hogar/breve-información-salud-infantil/problemas-de-comportamiento-en-niños/problemas-del-sueño-en-niños"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-11-tareas-de-la-casa-ninos-3-a-5-anos-autonomia",
     "fecha": "2026-12-11",
     "titulo": "¿Qué tareas de la casa puede hacer un niño de 3 a 5 años? Guía de autonomía por edad",
