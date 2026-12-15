@@ -1,5 +1,74 @@
 [
   {
+    "slug": "2026-12-15-actividades-para-ninos-en-vacaciones-3-a-5-anos-en-casa",
+    "fecha": "2026-12-15",
+    "titulo": "Actividades para niños en vacaciones: 15 ideas en casa para la edad de 3 a 5 años",
+    "titulo_seo": "Actividades para niños en vacaciones: 15 ideas (3 a 5 años)",
+    "emoji": "🏡",
+    "descripcion": "Actividades para niños en vacaciones: 15 ideas fáciles en casa para los 3 a 5 años, una rutina de ejemplo, qué hacer si se aburren y consejos de seguridad.",
+    "resumen": "Quince juegos sencillos con materiales de la casa para preescolares, una rutina flexible para organizar el día y claves para manejar el aburrimiento y prevenir accidentes en vacaciones.",
+    "categoria": "educacion",
+    "minutos": 7,
+    "palabras_clave": [
+      "actividades para niños en vacaciones",
+      "actividades para niños de 3 a 5 años en casa",
+      "juegos para niños en casa",
+      "vacaciones de diciembre con niños",
+      "rutina de vacaciones para preescolares",
+      "qué hacer cuando un niño está aburrido",
+      "planes con niños en Pereira",
+      "jardín infantil Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué actividades puede hacer un niño de 3 a 5 años en vacaciones?",
+        "respuesta": "Pistas de obstáculos con cojines, disfraces, títeres con medias, construcciones con cajas de cartón, música con ollas, experimentos de flotar o hundirse y ayudar en la cocina, siempre con un adulto cerca."
+      },
+      {
+        "pregunta": "¿Es malo que un niño se aburra en vacaciones?",
+        "respuesta": "No. Según especialistas del Child Mind Institute, el aburrimiento ayuda a tolerar la frustración y a desarrollar creatividad y planificación. A los más pequeños les sirve un menú de juegos con dibujos o elegir entre dos opciones."
+      },
+      {
+        "pregunta": "¿Cuánto tiempo debe moverse al día un niño de 3 o 4 años?",
+        "respuesta": "La OMS recomienda al menos 180 minutos de actividad física variada repartidos en el día, con 60 minutos o más de intensidad moderada a elevada."
+      },
+      {
+        "pregunta": "¿Hay que mantener la rutina en vacaciones?",
+        "respuesta": "Conviene conservar el orden del día y horarios de sueño parecidos, con flexibilidad. La OMS recomienda de 10 a 13 horas de sueño a los 3 y 4 años, incluida la siesta, con horarios regulares."
+      },
+      {
+        "pregunta": "¿Mi hijo debe hacer tareas o planas en vacaciones?",
+        "respuesta": "No hacen falta en la edad preescolar. El juego, los cuentos, la conversación y las tareas sencillas de la casa le permiten practicar lenguaje, conteo y autonomía."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "UNICEF — Actividades sin pantallas para niños y niñas",
+        "url": "https://www.unicef.org/parenting/es/cuidado-infantil/actividades-sin-pantallas"
+      },
+      {
+        "titulo": "HealthyChildren.org (AAP) — El poder del juego",
+        "url": "https://www.healthychildren.org/Spanish/family-life/power-of-play/Paginas/The-Power-of-Play-How-Fun-and-Games-Help-Children-Thrive.aspx"
+      },
+      {
+        "titulo": "OPS/OMS — Para crecer sanos, los niños tienen que pasar menos tiempo sentados y jugar más",
+        "url": "https://www.paho.org/es/noticias/24-4-2019-para-crecer-sanos-ninos-tienen-que-pasar-menos-tiempo-sentados-jugar-mas"
+      },
+      {
+        "titulo": "Child Mind Institute — Los beneficios del aburrimiento",
+        "url": "https://childmind.org/es/articulo/los-beneficios-del-aburrimiento/"
+      },
+      {
+        "titulo": "Ministerio de Salud — En estas vacaciones prevenga los accidentes en el hogar",
+        "url": "https://www.minsalud.gov.co/Comunicaciones/noticias/2022/Paginas/En-estas-vacaciones-prevenga-los-accidentes-en-el-hogar.aspx"
+      },
+      {
+        "titulo": "ICBF — Llamado a reforzar los cuidados de niñas, niños y adolescentes en vacaciones",
+        "url": "https://www.icbf.gov.co/node/78037"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-14-motricidad-fina-ninos-3-a-5-anos-actividades-en-casa",
     "fecha": "2026-12-14",
     "titulo": "Motricidad fina en niños de 3 a 5 años: qué esperar por edad y 12 actividades para hacer en casa",
