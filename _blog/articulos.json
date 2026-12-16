@@ -1,5 +1,74 @@
 [
   {
+    "slug": "2026-12-16-como-quitar-el-panal-control-de-esfinteres-3-anos",
+    "fecha": "2026-12-16",
+    "titulo": "¿Cómo quitar el pañal a un niño de 3 años? Señales, pasos y qué hacer con los accidentes",
+    "titulo_seo": "Cómo quitar el pañal a los 3 años: señales y pasos",
+    "emoji": "🚽",
+    "descripcion": "Cómo quitar el pañal sin regaños: señales de que tu hijo está listo, plan paso a paso, qué hacer con los accidentes, la noche y cuándo ir al pediatra.",
+    "resumen": "Una guía tranquila para acompañar el control de esfínteres: cómo saber si tu hijo está listo, nueve pasos para la casa, manejo de accidentes y señales para consultar.",
+    "categoria": "familia",
+    "minutos": 7,
+    "palabras_clave": [
+      "cómo quitar el pañal",
+      "control de esfínteres",
+      "dejar el pañal a los 3 años",
+      "enseñar a ir al baño",
+      "cuándo quitar el pañal de noche",
+      "niño de 3 años no avisa para ir al baño",
+      "entrenamiento para dejar el pañal",
+      "jardín infantil Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Es normal que un niño de 3 años todavía use pañal?",
+        "respuesta": "Puede serlo. Según el Manual MSD, el control de la orina durante el día suele lograrse entre los 3 y los 4 años. Si ya pasó los 3 años y no controla de día o no muestra interés, conviene comentarlo con el pediatra."
+      },
+      {
+        "pregunta": "¿Cuánto tiempo se demora un niño en dejar el pañal?",
+        "respuesta": "Suele tomar de 3 a 6 meses, según KidsHealth, y empezar demasiado pronto puede alargar el proceso. El control durante la noche puede tardar meses o incluso años más."
+      },
+      {
+        "pregunta": "¿Qué hago si mi hijo se orina en la ropa?",
+        "respuesta": "Mantén la calma, cámbialo y recuérdale con cariño que la próxima vez puede avisar. El ICBF advierte que gritar, castigar o golpear aumenta el estrés y dificulta el aprendizaje."
+      },
+      {
+        "pregunta": "¿Cuándo se quita el pañal de noche?",
+        "respuesta": "Después de lograr el control durante el día. El ICBF sugiere esperar a que el niño pase unos 15 días sin mojar el pañal nocturno. Aun así, puede haber escapes ocasionales."
+      },
+      {
+        "pregunta": "¿Qué hago si mi hijo no quiere sentarse en la bacinilla?",
+        "respuesta": "No lo obligues. Si se resiste durante varios días, haz una pausa de algunas semanas e inténtalo de nuevo. Si se aguanta el popó o le duele, consulta al pediatra, porque puede tener estreñimiento."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "ICBF — Orientaciones para enseñar a los niños a usar el baño",
+        "url": "https://www.icbf.gov.co/node/100380"
+      },
+      {
+        "titulo": "Mayo Clinic — Entrenamiento para dejar los pañales",
+        "url": "https://www.mayoclinic.org/es/healthy-lifestyle/infant-and-toddler-health/in-depth/potty-training/art-20045230"
+      },
+      {
+        "titulo": "Manual MSD — Control de esfínteres",
+        "url": "https://www.msdmanuals.com/es/hogar/salud-infantil/supervisi%C3%B3n-de-la-salud-en-los-ni%C3%B1os-sanos/control-de-esf%C3%ADnteres"
+      },
+      {
+        "titulo": "KidsHealth — Enseñar a su hijo a usar el baño",
+        "url": "https://kidshealth.org/BarbaraBushChildrens/es/parents/toilet-teaching.html"
+      },
+      {
+        "titulo": "En Familia (AEPED) — Enuresis",
+        "url": "https://enfamilia.aeped.es/printpdf/temas-salud/enuresis"
+      },
+      {
+        "titulo": "NIDDK — Estreñimiento en los niños",
+        "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/estrenimiento-ninos/ver-todo-contenido"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-15-actividades-para-ninos-en-vacaciones-3-a-5-anos-en-casa",
     "fecha": "2026-12-15",
     "titulo": "Actividades para niños en vacaciones: 15 ideas en casa para la edad de 3 a 5 años",
