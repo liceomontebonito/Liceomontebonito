@@ -1,5 +1,74 @@
 [
   {
+    "slug": "2026-12-18-seguridad-en-casa-prevenir-accidentes-ninos-3-a-5-anos",
+    "fecha": "2026-12-18",
+    "titulo": "Seguridad en casa para niños de 3 a 5 años: cómo prevenir caídas, quemaduras e intoxicaciones",
+    "titulo_seo": "Seguridad en casa para niños: cómo prevenir accidentes",
+    "emoji": "🏠",
+    "descripcion": "Guía de seguridad en casa para niños de 3 a 5 años: revisión por espacios, cómo evitar caídas, quemaduras, intoxicaciones y atragantamiento y qué hacer si pasa.",
+    "resumen": "Una lista práctica para revisar cocina, baño, habitaciones y patio, prevenir los accidentes más comunes en preescolares y enseñarle autocuidado a tu hijo sin asustarlo.",
+    "categoria": "sociedad",
+    "minutos": 7,
+    "palabras_clave": [
+      "seguridad en casa para niños",
+      "prevenir accidentes en el hogar",
+      "accidentes domésticos en niños",
+      "prevención de intoxicaciones en niños",
+      "cómo evitar caídas en niños",
+      "quemaduras en niños prevención",
+      "atragantamiento en niños pequeños",
+      "jardín infantil Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Cuáles son los accidentes más comunes en casa en niños de 3 a 5 años?",
+        "respuesta": "Las caídas, las quemaduras, las intoxicaciones con medicamentos o productos de aseo, el ahogamiento en recipientes con agua y el atragantamiento con alimentos u objetos pequeños."
+      },
+      {
+        "pregunta": "¿Se pueden prevenir los accidentes en el hogar?",
+        "respuesta": "Sí. El ICBF señala que más del 90 % de los accidentes pueden prevenirse con supervisión y con cambios sencillos en la casa, como guardar los químicos bajo llave y proteger ventanas y balcones."
+      },
+      {
+        "pregunta": "¿Qué hago si mi hijo se tomó un medicamento o un producto de aseo?",
+        "respuesta": "No le provoques el vómito ni le des leche o remedios caseros. Llama a la Línea Nacional de Toxicología, 01 8000 916012, o al 123, y llévalo a urgencias con el envase del producto."
+      },
+      {
+        "pregunta": "¿A qué temperatura debe estar el agua del baño de un niño?",
+        "respuesta": "UNICEF recomienda que el agua del baño esté entre 37 y 38 °C y que el calentador no supere los 50 °C. Pruébala siempre antes de meter a tu hijo y nunca lo dejes solo en la bañera."
+      },
+      {
+        "pregunta": "¿Hasta qué edad hay que cortar las uvas y las salchichas?",
+        "respuesta": "La Academia Americana de Pediatría recomienda cortar en trocitos pequeños los alimentos redondos y firmes, como uvas y salchichas, por lo menos hasta los 4 años, y que el niño coma sentado y acompañado."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "ICBF — Tomar medidas adecuadas para prevenir accidentes en el hogar y sus entornos",
+        "url": "https://www.icbf.gov.co/system/files/procesos/pu26.mo13.pp_ficha_practica_15-tomar_medidas_adecuadas_para_prevenir_accidentes_en_el_hogar_y_sus_entornos_v1_0.pdf"
+      },
+      {
+        "titulo": "OMS — Ahogamientos: datos y cifras",
+        "url": "https://www.who.int/es/news-room/fact-sheets/detail/drowning/"
+      },
+      {
+        "titulo": "UNICEF — Quemaduras y lesiones relacionadas con el fuego",
+        "url": "https://www.unicef.org/parenting/es/seguridad/quemaduras-lesiones-relacionadas-con-fuego"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Prevención de la asfixia",
+        "url": "https://www.healthychildren.org/Spanish/health-issues/injuries-emergencies/Paginas/Choking-Prevention.aspx"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Seguridad en el hogar",
+        "url": "https://www.healthychildren.org/Spanish/safety-prevention/at-home/Paginas/Home-Safety-Heres-How.aspx"
+      },
+      {
+        "titulo": "Ministerio de Salud — Línea Nacional de Toxicología",
+        "url": "https://minsalud.gov.co/salud/prestacion-servicios/Paginas/linea-nacional-de-toxicologia.aspx"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-16-como-quitar-el-panal-control-de-esfinteres-3-anos",
     "fecha": "2026-12-16",
     "titulo": "¿Cómo quitar el pañal a un niño de 3 años? Señales, pasos y qué hacer con los accidentes",
