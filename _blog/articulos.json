@@ -1,5 +1,70 @@
 [
   {
+    "slug": "2026-12-19-emociones-en-ninos-3-a-5-anos-como-nombrarlas",
+    "fecha": "2026-12-19",
+    "titulo": "Emociones en niños de 3 a 5 años: ¿cómo enseñarle a tu hijo a reconocerlas y nombrarlas?",
+    "titulo_seo": "Emociones en niños de 3 a 5 años: cómo enseñar a nombrarlas",
+    "emoji": "💛",
+    "descripcion": "Cómo enseñar a tu hijo de 3 a 5 años a reconocer y nombrar sus emociones: qué es normal por edad, pasos para acompañarlo y actividades para hacer en casa.",
+    "resumen": "Una guía práctica para ayudar a tu hijo a ponerle nombre a lo que siente, con el método de notar y nombrar, vocabulario por etapas y juegos sencillos para casa.",
+    "categoria": "desarrollo",
+    "minutos": 7,
+    "palabras_clave": [
+      "emociones en niños de 3 a 5 años",
+      "cómo enseñar las emociones a los niños",
+      "educación emocional infantil",
+      "nombrar emociones niños",
+      "desarrollo socioemocional primera infancia",
+      "actividades de emociones para preescolar",
+      "inteligencia emocional en niños",
+      "jardín infantil Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿A qué edad un niño puede nombrar sus emociones?",
+        "respuesta": "Entre los 3 y los 5 años la mayoría empieza a usar palabras como feliz, triste, enojado o asustado, sobre todo si los adultos las nombran con frecuencia. El vocabulario más fino (frustrado, celoso, orgulloso) se va sumando con la práctica."
+      },
+      {
+        "pregunta": "¿Qué hago cuando mi hijo está muy enojado?",
+        "respuesta": "Primero asegúrate de que esté seguro y cálmate tú. Luego acércate, ponle nombre a lo que siente y, cuando baje la intensidad, pon el límite a la conducta y busquen juntos una solución."
+      },
+      {
+        "pregunta": "¿Está bien dejar que mi hijo llore o se enoje?",
+        "respuesta": "Sí. Todas las emociones son válidas y le dan información sobre lo que vive. Lo que se enseña es qué hacer con ellas sin lastimarse ni lastimar a otros."
+      },
+      {
+        "pregunta": "¿Qué actividades ayudan a trabajar las emociones en casa?",
+        "respuesta": "Leer cuentos y preguntar cómo se sienten los personajes, hacer caras frente al espejo, usar un termómetro de emociones y jugar con muñecos a resolver situaciones cotidianas."
+      },
+      {
+        "pregunta": "¿Cuándo debo consultar a un profesional?",
+        "respuesta": "Si las pataletas son muy frecuentes o peligrosas, si tu hijo está triste o retraído la mayor parte del tiempo, si pierde habilidades que ya tenía o si tiene mucha dificultad para relacionarse. En esos casos, consulta al pediatra o a un psicólogo infantil."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Ministerio de Educación Nacional — Desarrollo socioemocional y salud mental de niñas y niños en la primera infancia en el marco de la educación inicial",
+        "url": "https://www.icbf.gov.co/system/files/PDF%20para%20cargar%20en%20nuestro%20dominio%20para%20ponerlo%20en%20el%20PDF%20de%20esta%20seccio%CC%81n-%20DesarrolloSocioemocional.pdf"
+      },
+      {
+        "titulo": "CDC — Notar y nombrar las emociones",
+        "url": "https://www.cdc.gov/parenting-toddlers/es/noticing-and-naming/el-manejo-emocional.html"
+      },
+      {
+        "titulo": "UNICEF Uruguay — Las emociones en la infancia: ¿cómo aprenden niños y niñas a manejarlas?",
+        "url": "https://www.unicef.org/uruguay/crianza/etapa-escolar/las-emociones-en-la-infancia-como-aprenden-ninos-y-ninas-manejarlas"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Desarrollo emocional en los niños en edad preescolar",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/preschool/Paginas/Emotional-Development-in-Preschoolers.aspx"
+      },
+      {
+        "titulo": "CDC — Consejos para la crianza positiva: niños en edad preescolar (de 3 a 5 años)",
+        "url": "https://www.cdc.gov/child-development/es/positive-parenting-tips/consejos-para-la-crianza-positiva-ninos-en-edad-prescolar-de-3-a-5-anos.html"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-18-seguridad-en-casa-prevenir-accidentes-ninos-3-a-5-anos",
     "fecha": "2026-12-18",
     "titulo": "Seguridad en casa para niños de 3 a 5 años: cómo prevenir caídas, quemaduras e intoxicaciones",
