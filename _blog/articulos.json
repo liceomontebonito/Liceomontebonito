@@ -1,5 +1,70 @@
 [
   {
+    "slug": "2026-12-20-celos-por-un-hermanito-ninos-3-a-5-anos",
+    "fecha": "2026-12-20",
+    "titulo": "Celos por un hermanito: ¿cómo ayudar a tu hijo de 3 a 5 años con la llegada del bebé?",
+    "titulo_seo": "Celos por un hermanito: cómo ayudar a tu hijo de 3 a 5 años",
+    "emoji": "👶",
+    "descripcion": "Celos por un hermanito en niños de 3 a 5 años: señales, cómo preparar a tu hijo para la llegada del bebé, qué hacer con las regresiones y cuándo consultar.",
+    "resumen": "Una guía práctica para entender los celos de tu hijo cuando llega un hermanito, prepararlo antes del nacimiento y acompañarlo en casa con calma, límites y tiempo exclusivo.",
+    "categoria": "familia",
+    "minutos": 7,
+    "palabras_clave": [
+      "celos por un hermanito",
+      "celos entre hermanos",
+      "preparar a mi hijo para la llegada de un hermano",
+      "regresión infantil por nuevo hermano",
+      "hermano mayor celoso",
+      "crianza niños 3 a 5 años",
+      "jardín infantil Dosquebradas",
+      "escuela de padres Pereira"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Es normal que mi hijo tenga celos de su hermanito?",
+        "respuesta": "Sí. Los celos entre hermanos son muy habituales, sobre todo en el primer hijo, y se relacionan con el miedo a perder el cariño y la atención de los papás. Con paciencia y acompañamiento suelen ir disminuyendo."
+      },
+      {
+        "pregunta": "¿Por qué mi hijo volvió a mojarse o a pedir tetero desde que nació el bebé?",
+        "respuesta": "Son regresiones, una forma de pedir cuidado y atención ante un cambio grande. No lo regañes ni lo avergüences: dale afecto, elogia sus conductas de niño grande y mantén sus rutinas."
+      },
+      {
+        "pregunta": "¿Cuándo debo contarle a mi hijo que va a tener un hermanito?",
+        "respuesta": "Lo ideal es que se entere por ti y no por otra persona, en un momento natural, como cuando pregunte por la barriga de mamá o cuando compren cosas para el bebé."
+      },
+      {
+        "pregunta": "¿Qué hago si mi hijo le pega al bebé?",
+        "respuesta": "Detén la conducta con calma y firmeza, nombra lo que siente y ofrécele otra forma de expresar la rabia. Nunca dejes al bebé sin supervisión con el hermano mayor mientras pasa esta etapa."
+      },
+      {
+        "pregunta": "¿Cuándo debo consultar a un profesional por los celos?",
+        "respuesta": "Si una regresión dura más de 2 o 3 semanas, si las agresiones son frecuentes o peligrosas, o si tu hijo está triste o retraído la mayor parte del tiempo. En esos casos consulta al pediatra o a un psicólogo infantil."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "UNICEF — Cómo preparar a tu hijo o hija ante la llegada de un nuevo hermano",
+        "url": "https://www.unicef.org/parenting/es/cuidado-infantil/preparar-hijo-ante-llegada-de-hermano"
+      },
+      {
+        "titulo": "UNICEF — Qué son las regresiones en la infancia y cómo ayudar a tu hijo o hija a superarlas",
+        "url": "https://www.unicef.org/parenting/es/desarrollo-infantil/que-son-las-regresiones-en-la-infancia"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Cómo preparar a su familia para la llegada de un nuevo bebé",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/prenatal/Paginas/Preparing-Your-Family-for-a-New-Baby.aspx"
+      },
+      {
+        "titulo": "En Familia (Asociación Española de Pediatría) — Celos en los niños... casi normales",
+        "url": "https://enfamilia.aeped.es/printpdf/vida-sana/celos-en-ninoscasi-normales"
+      },
+      {
+        "titulo": "Child Mind Institute — Preparar a tu hijo para la llegada de un hermano",
+        "url": "https://childmind.org/es/articulo/preparar-a-su-hijo-para-un-nuevo-hermano/"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-19-emociones-en-ninos-3-a-5-anos-como-nombrarlas",
     "fecha": "2026-12-19",
     "titulo": "Emociones en niños de 3 a 5 años: ¿cómo enseñarle a tu hijo a reconocerlas y nombrarlas?",
