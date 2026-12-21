@@ -1,5 +1,66 @@
 [
   {
+    "slug": "2026-12-21-ansiedad-por-separacion-ninos-3-a-5-anos",
+    "fecha": "2026-12-21",
+    "titulo": "Ansiedad por separación en niños de 3 a 5 años: ¿cómo lograr despedidas tranquilas en el jardín?",
+    "titulo_seo": "Ansiedad por separación en niños de 3 a 5 años: qué hacer",
+    "emoji": "🤗",
+    "descripcion": "Ansiedad por separación en niños de 3 a 5 años: por qué aparece, cómo despedirte sin lágrimas eternas, cómo prepararlo en casa y cuándo consultar.",
+    "resumen": "Una guía práctica para entender la ansiedad por separación de tu hijo, hacer despedidas cortas y seguras en el jardín y saber cuándo conviene consultar a un profesional.",
+    "categoria": "desarrollo",
+    "minutos": 7,
+    "palabras_clave": [
+      "ansiedad por separación",
+      "ansiedad por separación en niños",
+      "mi hijo llora cuando lo dejo en el jardín",
+      "adaptación al jardín infantil",
+      "apego en niños de 3 a 5 años",
+      "trastorno de ansiedad por separación",
+      "jardín infantil Dosquebradas",
+      "escuela de padres Pereira"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Es normal que mi hijo de 3 años llore cuando lo dejo en el jardín?",
+        "respuesta": "Sí. La ansiedad por separación es muy común en la primera infancia y suele reaparecer ante cambios como la entrada al jardín o el regreso de vacaciones. En la mayoría de los niños el llanto se calma pocos minutos después de la despedida."
+      },
+      {
+        "pregunta": "¿Es mejor irme sin que mi hijo me vea para que no llore?",
+        "respuesta": "No. Escaparte a escondidas le enseña que puedes desaparecer en cualquier momento y aumenta su inseguridad. Es mejor una despedida corta, cariñosa y siempre igual, y luego irte con seguridad."
+      },
+      {
+        "pregunta": "¿Cuánto tarda un niño en adaptarse al jardín?",
+        "respuesta": "Depende de cada niño, pero con despedidas cortas, rutinas estables y promesas cumplidas la mayoría se adapta en pocas semanas. Si la angustia no disminuye con el tiempo, habla con los docentes y con el pediatra."
+      },
+      {
+        "pregunta": "¿Cuándo la ansiedad por separación deja de ser normal?",
+        "respuesta": "Cuando es mucho más intensa que la de otros niños de su edad, dura al menos un mes y le impide jugar, dormir, comer o asistir al jardín. En ese caso consulta al pediatra o a un psicólogo infantil."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "UNICEF — Cómo afrontar la ansiedad por separación",
+        "url": "https://www.unicef.org/parenting/es/cuidado-infantil/como-afrontar-ansiedad-separacion-de-tu-hijo"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Cómo aliviar la ansiedad de separación de su hijo",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/toddler/Paginas/soothing-your-childs-separation-anxiety.aspx"
+      },
+      {
+        "titulo": "Mayo Clinic — Trastorno de ansiedad por separación: síntomas y causas",
+        "url": "https://www.mayoclinic.org/es/diseases-conditions/separation-anxiety-disorder/symptoms-causes/syc-20377455"
+      },
+      {
+        "titulo": "Manual MSD (versión para el público general) — Trastorno de ansiedad por separación",
+        "url": "https://www.msdmanuals.com/es/hogar/salud-infantil/trastornos-de-la-salud-mental-en-ni%C3%B1os-y-adolescentes/trastorno-de-ansiedad-por-separaci%C3%B3n"
+      },
+      {
+        "titulo": "Child Mind Institute — Cómo separarse de los niños muy apegados",
+        "url": "https://childmind.org/es/articulo/como-separarse-de-los-ninos-apegados/"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-20-celos-por-un-hermanito-ninos-3-a-5-anos",
     "fecha": "2026-12-20",
     "titulo": "Celos por un hermanito: ¿cómo ayudar a tu hijo de 3 a 5 años con la llegada del bebé?",
