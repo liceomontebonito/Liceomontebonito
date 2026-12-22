@@ -1,5 +1,66 @@
 [
   {
+    "slug": "2026-12-22-juego-libre-ninos-3-a-5-anos-aprendizaje",
+    "fecha": "2026-12-22",
+    "titulo": "Juego libre en niños de 3 a 5 años: ¿por qué jugar es la mejor forma de aprender?",
+    "titulo_seo": "Juego libre en niños de 3 a 5 años: por qué y cómo fomentarlo",
+    "emoji": "🧸",
+    "descripcion": "Juego libre en niños de 3 a 5 años: qué aprende tu hijo cuando juega, tipos de juego por edad y 8 consejos para fomentarlo en casa sin pantallas.",
+    "resumen": "Descubre por qué el juego libre es clave para el aprendizaje en la primera infancia, qué tipos de juego son propios de los 3 a 5 años y cómo acompañarlo en casa como compañero y no como profesor.",
+    "categoria": "educacion",
+    "minutos": 7,
+    "palabras_clave": [
+      "juego libre",
+      "juego libre en niños",
+      "aprendizaje a través del juego",
+      "juego simbólico 3 a 5 años",
+      "importancia del juego en la primera infancia",
+      "juegos para niños en casa",
+      "el juego en la educación inicial",
+      "jardín infantil Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué es el juego libre en niños?",
+        "respuesta": "Es el juego que el niño elige, inicia y conduce por sí mismo: decide a qué juega, con qué materiales y con qué reglas, sin un objetivo impuesto por el adulto."
+      },
+      {
+        "pregunta": "¿Jugar todo el día hace que mi hijo aprenda menos?",
+        "respuesta": "No. En la primera infancia el juego es una de las principales formas de aprendizaje: fortalece el lenguaje, la atención, la creatividad, la regulación emocional y las habilidades sociales que luego sostienen la lectura y las matemáticas."
+      },
+      {
+        "pregunta": "¿Qué juguetes son mejores para el juego libre?",
+        "respuesta": "Los materiales sencillos y abiertos, como bloques, cajas de cartón, telas, recipientes, plastilina y disfraces. Los juguetes electrónicos que lo hacen todo solos dejan menos espacio a la imaginación."
+      },
+      {
+        "pregunta": "¿Debo jugar con mi hijo o dejarlo solo?",
+        "respuesta": "Las dos cosas. Dale ratos para jugar por su cuenta y, cuando te invite, únete como compañero siguiendo su historia, sin dirigir ni corregir su juego."
+      },
+      {
+        "pregunta": "¿Cuándo debo consultar por la forma de jugar de mi hijo?",
+        "respuesta": "Si casi nunca juega a imaginar, repite el mismo juego de forma muy rígida, no muestra interés por otros niños o pierde habilidades que ya tenía, conviene hablar con el pediatra."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Ministerio de Educación Nacional — El juego en la educación inicial (Documento 22)",
+        "url": "https://www.mineducacion.gov.co/1780/articles-341880_archivo_pdf_doc_22.pdf"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — El poder del juego: cómo la diversión y los juegos ayudan a los niños a prosperar",
+        "url": "https://www.healthychildren.org/Spanish/family-life/power-of-play/Paginas/The-Power-of-Play-How-Fun-and-Games-Help-Children-Thrive.aspx"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — 3 maneras en que su hijo desarrolla habilidades importantes a través del juego",
+        "url": "https://www.healthychildren.org/Spanish/family-life/power-of-play/paginas/3-ways-your-child-builds-important-life-skills-through-play.aspx"
+      },
+      {
+        "titulo": "UNICEF — El poder del juego: una historia con datos mundiales (2026)",
+        "url": "https://data.unicef.org/wp-content/uploads/2026/11/UNICEF-The-Power-of-Play_ES-1.pdf"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-21-ansiedad-por-separacion-ninos-3-a-5-anos",
     "fecha": "2026-12-21",
     "titulo": "Ansiedad por separación en niños de 3 a 5 años: ¿cómo lograr despedidas tranquilas en el jardín?",
