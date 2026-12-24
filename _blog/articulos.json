@@ -1,5 +1,70 @@
 [
   {
+    "slug": "2026-12-24-uso-del-celular-de-los-padres-frente-a-los-hijos",
+    "fecha": "2026-12-24",
+    "titulo": "Uso del celular de los padres frente a los hijos: ¿cómo afecta a los niños de 3 a 5 años?",
+    "titulo_seo": "Uso del celular de los padres: cómo afecta a niños de 3 a 5",
+    "emoji": "📱",
+    "descripcion": "Uso del celular de los padres frente a los hijos: qué es la tecnointerferencia, qué dicen los estudios y 8 consejos para estar más presente en casa.",
+    "resumen": "Descubre cómo el uso del celular de los padres puede afectar la conducta y el vínculo con los niños de 3 a 5 años, y qué cambios sencillos ayudan a estar más presentes en casa.",
+    "categoria": "sociedad",
+    "minutos": 7,
+    "palabras_clave": [
+      "uso del celular de los padres",
+      "tecnointerferencia",
+      "padres y celular frente a los hijos",
+      "celular y crianza",
+      "pantallas en familia",
+      "niños de 3 a 5 años",
+      "plan de medios familiar",
+      "jardín infantil Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué es la tecnointerferencia?",
+        "respuesta": "Son las interrupciones que los dispositivos causan en la interacción entre padres e hijos, como contestar mensajes mientras el niño habla o revisar redes durante la comida."
+      },
+      {
+        "pregunta": "¿Afecta a mi hijo que yo use el celular delante de él?",
+        "respuesta": "El uso ocasional no es un problema. Los estudios asocian las interrupciones frecuentes con más conductas difíciles en niños pequeños y con menos conversación y atención compartida, claves para su lenguaje y sus emociones."
+      },
+      {
+        "pregunta": "¿Por qué mi hijo hace pataletas cuando uso el celular?",
+        "respuesta": "Porque tu atención es lo que más valora. Cuando siente que la pantalla se la quita, busca recuperarla, y las conductas difíciles suelen funcionar para conseguirlo."
+      },
+      {
+        "pregunta": "¿Cómo puedo usar menos el celular frente a mis hijos?",
+        "respuesta": "Define momentos sin pantallas, como comidas y hora de dormir, deja el teléfono en un lugar fijo, silencia notificaciones y usa un temporizador para tus pausas."
+      },
+      {
+        "pregunta": "¿Cuándo debo consultar a un profesional?",
+        "respuesta": "Si no logras controlar tu propio uso aunque lo intentes, o si tu hijo tiene rabietas muy frecuentes, retrocesos en el lenguaje o se aísla mucho, consulta al pediatra o a un psicólogo."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "McDaniel y Radesky (2018) — Technoference: parent distraction with technology and associations with child behavior problems (Child Development)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5681450/"
+      },
+      {
+        "titulo": "McDaniel y Radesky (2018) — Technoference: longitudinal associations between parent technology use, parenting stress, and child behavior problems (Pediatric Research)",
+        "url": "https://www.nature.com/articles/s41390-018-0052-6"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Padres de niños pequeños: dejen sus teléfonos inteligentes",
+        "url": "https://www.healthychildren.org/Spanish/family-life/Media/paginas/Parents-of-Young-Children-Put-Down-Your-Smartphones.aspx"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Cómo hacer un plan de uso de medios en familia",
+        "url": "https://www.healthychildren.org/Spanish/family-life/media/paginas/how-to-make-a-family-media-use-plan.aspx"
+      },
+      {
+        "titulo": "UNICEF — Diez formas de establecer buenos hábitos digitales en casa",
+        "url": "https://www.unicef.org/parenting/es/cuidado-infantil/10-formas-establecer-buenos-habitos-digitales-en-casa"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-23-lavado-de-manos-ninos-3-a-5-anos-habitos-de-higiene",
     "fecha": "2026-12-23",
     "titulo": "Lavado de manos en niños de 3 a 5 años: ¿cómo enseñarle a tu hijo hábitos de higiene que duren?",
