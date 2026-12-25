@@ -1,5 +1,70 @@
 [
   {
+    "slug": "2026-12-25-motricidad-gruesa-ninos-3-a-5-anos-juegos-en-casa",
+    "fecha": "2026-12-25",
+    "titulo": "Motricidad gruesa en niños de 3 a 5 años: ¿qué es esperable y qué juegos hacer en casa?",
+    "titulo_seo": "Motricidad gruesa en niños de 3 a 5 años: edades y juegos",
+    "emoji": "🤸",
+    "descripcion": "Motricidad gruesa en niños de 3 a 5 años: qué es esperable a cada edad, cuánto deben moverse según la OMS y 10 juegos para hacer en casa.",
+    "resumen": "Conoce qué movimientos son esperables entre los 3 y los 5 años, cuánta actividad física recomienda la OMS y juegos sencillos para estimular la motricidad gruesa de tu hijo en casa.",
+    "categoria": "desarrollo",
+    "minutos": 7,
+    "palabras_clave": [
+      "motricidad gruesa",
+      "motricidad gruesa en niños de 3 a 5 años",
+      "juegos de motricidad gruesa en casa",
+      "actividad física en preescolar",
+      "recomendaciones OMS menores de 5 años",
+      "desarrollo motor infantil",
+      "equilibrio y coordinación",
+      "jardín infantil Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué es la motricidad gruesa?",
+        "respuesta": "Es la capacidad de controlar los músculos grandes del cuerpo para caminar, correr, saltar, trepar, lanzar y mantener el equilibrio."
+      },
+      {
+        "pregunta": "¿Cuánta actividad física necesita un niño de 3 a 4 años?",
+        "respuesta": "La OMS recomienda al menos 180 minutos al día de actividad variada, de los cuales al menos 60 sean de intensidad moderada a vigorosa, repartidos durante el día."
+      },
+      {
+        "pregunta": "¿A qué edad salta un niño en un pie?",
+        "respuesta": "Los CDC incluyen saltar en un pie entre los indicadores esperados a los 5 años, aunque muchos niños empiezan a intentarlo desde los 4."
+      },
+      {
+        "pregunta": "¿Qué juegos ayudan a la motricidad gruesa en casa?",
+        "respuesta": "Circuitos con cojines, caminar sobre una línea de cinta, imitar animales, congelados con música, lanzar y atrapar una pelota, rayuela y rondas tradicionales."
+      },
+      {
+        "pregunta": "¿Cuándo debo consultar al pediatra por la motricidad de mi hijo?",
+        "respuesta": "Si no alcanza varios indicadores de su edad, pierde habilidades que tenía, se cae mucho más que otros niños o usa mucho más un lado del cuerpo que el otro."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "OPS/OMS — Para crecer sanos, los niños tienen que pasar menos tiempo sentados y jugar más",
+        "url": "https://www.paho.org/es/noticias/24-4-2019-para-crecer-sanos-ninos-tienen-que-pasar-menos-tiempo-sentados-jugar-mas"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Hitos del movimiento en niños en edad preescolar",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/preschool/Paginas/Movement-Milestones-in-Preschoolers.aspx"
+      },
+      {
+        "titulo": "CDC — Indicadores del desarrollo a los 4 años",
+        "url": "https://www.cdc.gov/act-early/es/milestones/4-years.html"
+      },
+      {
+        "titulo": "CDC — Lista de verificación de los indicadores del desarrollo para 5 años",
+        "url": "https://www.cdc.gov/act-early/es/digital-online-checklist/5-years.html"
+      },
+      {
+        "titulo": "Ministerio de Educación Nacional — Actividades rectoras de la primera infancia y de la educación inicial",
+        "url": "https://www.mineducacion.gov.co/primerainfancia/1739/article-178032.html"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-24-uso-del-celular-de-los-padres-frente-a-los-hijos",
     "fecha": "2026-12-24",
     "titulo": "Uso del celular de los padres frente a los hijos: ¿cómo afecta a los niños de 3 a 5 años?",
