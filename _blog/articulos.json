@@ -1,5 +1,70 @@
 [
   {
+    "slug": "2026-12-26-bilinguismo-temprano-ingles-ninos-3-a-5-anos",
+    "fecha": "2026-12-26",
+    "titulo": "Bilingüismo temprano: ¿es bueno que mi hijo de 3 a 5 años aprenda inglés?",
+    "titulo_seo": "Bilingüismo temprano en niños de 3 a 5 años: mitos y consejos",
+    "emoji": "🌎",
+    "descripcion": "Bilingüismo temprano en niños de 3 a 5 años: ¿dos idiomas confunden o retrasan el habla? Mitos, beneficios y cómo apoyar el inglés en casa.",
+    "resumen": "Descubre qué dicen los expertos sobre aprender dos idiomas en preescolar, por qué no confunde ni retrasa a los niños y cómo apoyar el inglés en casa aunque no lo hables.",
+    "categoria": "educacion",
+    "minutos": 7,
+    "palabras_clave": [
+      "bilingüismo temprano",
+      "bilingüismo en niños de 3 a 5 años",
+      "inglés para niños de preescolar",
+      "aprender dos idiomas",
+      "mitos del bilingüismo",
+      "niños bilingües",
+      "desarrollo del lenguaje",
+      "jardín infantil en Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Aprender dos idiomas retrasa el habla de los niños?",
+        "respuesta": "No. Según la Academia Americana de Pediatría, lo que cuenta es el vocabulario total entre ambos idiomas, que es comparable al de un niño monolingüe."
+      },
+      {
+        "pregunta": "¿Es normal que mi hijo mezcle español e inglés en una frase?",
+        "respuesta": "Sí. Mezclar palabras o reglas de dos idiomas es parte normal del proceso y no indica confusión."
+      },
+      {
+        "pregunta": "¿Puedo apoyar el inglés en casa si no lo hablo bien?",
+        "respuesta": "Sí. Háblale mucho en el idioma que mejor dominas y acompáñalo con canciones, cuentos y juegos en inglés, valorando la práctica más que la perfección."
+      },
+      {
+        "pregunta": "¿Qué es el periodo silencioso en niños que aprenden otro idioma?",
+        "respuesta": "Es una etapa de semanas o meses en la que el niño escucha y comprende el nuevo idioma antes de empezar a hablarlo. Es normal."
+      },
+      {
+        "pregunta": "¿Cuándo consultar a un fonoaudiólogo si mi hijo es bilingüe?",
+        "respuesta": "Si tiene dificultades para comprender o expresarse también en su idioma más fuerte, si pierde habilidades o si cuesta entenderle. La evaluación debe considerar todos sus idiomas."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "HealthyChildren (AAP) — 7 mitos y realidades sobre los niños bilingües y el aprendizaje de idiomas",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/gradeschool/school/Paginas/7-Myths-Facts-Bilingual-Children-Learning-Language.aspx"
+      },
+      {
+        "titulo": "ASHA — El aprendizaje de más de un idioma",
+        "url": "https://www.asha.org/public/speech/spanish/El-aprendizaje-de-mas-de-un-idioma/"
+      },
+      {
+        "titulo": "Head Start (ECLKC) — Bebés bilingües brillantes",
+        "url": "https://headstart.gov/es/publicacion/bebes-bilingues-brillantes"
+      },
+      {
+        "titulo": "Child Mind Institute — ¿Le debería enseñar un segundo idioma a mi hijo?",
+        "url": "https://childmind.org/es/articulo/le-deberia-ensenar-un-segundo-idioma-a-mi-hijo-o-hara-que-se-retrase-su-desarrollo-del-lenguaje/"
+      },
+      {
+        "titulo": "Ministerio de Educación Nacional — Actividades rectoras de la primera infancia y de la educación inicial",
+        "url": "https://www.mineducacion.gov.co/primerainfancia/1739/article-178032.html"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-25-motricidad-gruesa-ninos-3-a-5-anos-juegos-en-casa",
     "fecha": "2026-12-25",
     "titulo": "Motricidad gruesa en niños de 3 a 5 años: ¿qué es esperable y qué juegos hacer en casa?",
