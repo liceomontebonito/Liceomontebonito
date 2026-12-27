@@ -1,5 +1,70 @@
 [
   {
+    "slug": "2026-12-27-mordiscos-y-agresividad-ninos-3-a-5-anos",
+    "fecha": "2026-12-27",
+    "titulo": "Mordiscos y agresividad en niños de 3 a 5 años: ¿qué hacer si tu hijo muerde o pega?",
+    "titulo_seo": "Mordiscos y agresividad en niños de 3 a 5 años: qué hacer",
+    "emoji": "🤝",
+    "descripcion": "Mordiscos y agresividad en niños de 3 a 5 años: por qué muerden o pegan, qué hacer en el momento, qué evitar y cuándo consultar al especialista.",
+    "resumen": "Entiende por qué los niños en edad preescolar muerden, pegan o empujan, cómo responder con calma y firmeza, y qué estrategias ayudan a prevenirlo en casa y en el jardín.",
+    "categoria": "familia",
+    "minutos": 7,
+    "palabras_clave": [
+      "mordiscos en niños",
+      "agresividad en niños de 3 a 5 años",
+      "mi hijo muerde",
+      "mi hijo pega a otros niños",
+      "conducta agresiva en preescolar",
+      "manejo de emociones en niños",
+      "crianza respetuosa",
+      "jardín infantil en Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Es normal que un niño de 3 años muerda o pegue?",
+        "respuesta": "Sí, es frecuente en la etapa preescolar porque aún no tiene suficiente autocontrol ni lenguaje para expresar su frustración. Aun así, hay que enseñarle alternativas."
+      },
+      {
+        "pregunta": "¿Qué le digo a mi hijo cuando muerde a otro niño?",
+        "respuesta": "Una frase corta, firme y tranquila como \"No se muerde. Morder duele\". Luego atiende al niño lastimado y enséñale qué puede hacer la próxima vez."
+      },
+      {
+        "pregunta": "¿Sirve morder de vuelta para que aprenda?",
+        "respuesta": "No. No hay evidencia de que funcione y enseña que lastimar es válido cuando uno está enojado. En Colombia, además, la Ley 2089 de 2021 prohíbe el castigo físico."
+      },
+      {
+        "pregunta": "¿Hasta qué edad es normal que un niño muerda?",
+        "respuesta": "Morder es más común entre 1 y 2 años y suele desaparecer hacia los 3 o 4 años, a medida que mejora el lenguaje."
+      },
+      {
+        "pregunta": "¿Cuándo consultar por agresividad en un niño pequeño?",
+        "respuesta": "Si las agresiones son muy frecuentes o aumentan por más de un par de semanas, causan lesiones, muestran crueldad o la conducta empeora. Consulta al pediatra o a psicología infantil."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "HealthyChildren (AAP) — 10 consejos para corregir la conducta agresiva en los niños pequeños",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/toddler/Paginas/Aggressive-Behavior.aspx"
+      },
+      {
+        "titulo": "UNICEF Uruguay — La agresividad en niños de 3 a 5 años y cómo controlarla",
+        "url": "https://www.unicef.org/uruguay/crianza/primeros-anos/la-agresividad-en-ninos-de-3-5-anos-y-como-controlarla"
+      },
+      {
+        "titulo": "Zero to Three — Niños pequeños que muerden: en busca de la respuesta correcta",
+        "url": "https://www.zerotothree.org/resource/ninos-pequenos-que-muerden-en-busca-de-la-respuesta-correcta/"
+      },
+      {
+        "titulo": "KidsHealth (NAPNAP) — Hábito de morder",
+        "url": "https://kidshealth.org/NAPNAP/es/parents/stop-biting.html"
+      },
+      {
+        "titulo": "ICBF — El castigo físico contra los niños está prohibido en Colombia y se sanciona con prisión",
+        "url": "https://www.icbf.gov.co/node/262735"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-26-bilinguismo-temprano-ingles-ninos-3-a-5-anos",
     "fecha": "2026-12-26",
     "titulo": "Bilingüismo temprano: ¿es bueno que mi hijo de 3 a 5 años aprenda inglés?",
