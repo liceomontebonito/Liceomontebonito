@@ -1,5 +1,74 @@
 [
   {
+    "slug": "2026-12-28-nino-zurdo-lateralidad-3-a-5-anos",
+    "fecha": "2026-12-28",
+    "titulo": "¿Mi hijo es zurdo? Lateralidad en niños de 3 a 5 años: qué es normal y cómo apoyarlo",
+    "titulo_seo": "Niño zurdo: lateralidad en niños de 3 a 5 años y cómo apoyarlo",
+    "emoji": "✍️",
+    "descripcion": "¿Tu hijo es zurdo? Lateralidad en niños de 3 a 5 años: a qué edad se define, por qué no forzar la mano derecha, consejos en casa y cuándo consultar.",
+    "resumen": "Descubre a qué edad se define si un niño es zurdo o diestro, por qué no conviene corregir a un zurdo y qué adaptaciones sencillas lo ayudan en casa y en el jardín.",
+    "categoria": "desarrollo",
+    "minutos": 7,
+    "palabras_clave": [
+      "niño zurdo",
+      "lateralidad en niños",
+      "mi hijo es zurdo",
+      "zurdo o diestro",
+      "lateralidad cruzada",
+      "tijeras para zurdos",
+      "motricidad fina",
+      "jardín infantil en Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿A qué edad se sabe si un niño es zurdo?",
+        "respuesta": "Hacia los 3 años suele aparecer una mano preferida y hacia los 4 se establece la preferencia, aunque la lateralidad termina de consolidarse alrededor de los 7 años."
+      },
+      {
+        "pregunta": "¿Es malo obligar a un niño zurdo a usar la mano derecha?",
+        "respuesta": "Sí. Los pediatras recomiendan no presionar al niño; forzar el cambio puede generar confusión e inseguridad y no aporta ningún beneficio."
+      },
+      {
+        "pregunta": "¿Es normal que mi hijo use las dos manos a los 3 años?",
+        "respuesta": "Sí. Muchos niños alternan de mano durante varios años antes de definir su preferencia. Observa con paciencia y sin presionar."
+      },
+      {
+        "pregunta": "¿Qué es la lateralidad cruzada?",
+        "respuesta": "Es cuando el lado dominante no coincide en todo el cuerpo, por ejemplo, diestro de mano y zurdo de pie. En los primeros años es frecuente y no es motivo de alarma por sí sola."
+      },
+      {
+        "pregunta": "¿Cuándo consultar por la preferencia de mano?",
+        "respuesta": "Si hubo una preferencia muy marcada antes del año, si usa una mano con mucha menos fuerza o si tiene gran dificultad para coordinar ambas manos. Consulta al pediatra o al terapeuta ocupacional."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "HealthyChildren (AAP) — Habilidades con las manos y los dedos: 1 año",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/toddler/Paginas/Hand-and-Finger-Skills-1-Year-Olds.aspx"
+      },
+      {
+        "titulo": "Sociedad Colombiana de Pediatría — Revista Pediatría: La crianza es un arte",
+        "url": "https://encolombia.com/medicina/revistas-medicas/pediatria/vp-383/pediatria38303-crianza/"
+      },
+      {
+        "titulo": "Papadatou-Pastou y colaboradores (2020) — Human handedness: A meta-analysis, Psychological Bulletin",
+        "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/19889/Papadatou_Pastou_2020_Prevalence_of_left_handedness_PB_AAM.pdf?sequence=1"
+      },
+      {
+        "titulo": "Raising Children Network — Handwriting: preschoolers",
+        "url": "https://raisingchildren.net.au/preschoolers/play-learning/learning-ideas/handwriting"
+      },
+      {
+        "titulo": "Today's Parent — Life as a lefty: How to help your left-handed kid",
+        "url": "https://www.todaysparent.com/kids/preschool/life-as-a-lefty-how-to-help-your-left-handed-kid/"
+      },
+      {
+        "titulo": "NICE — Finding out if your child has cerebral palsy",
+        "url": "https://www.nice.org.uk/guidance/ng62/ifp/chapter/Finding-out-if-your-child-has-cerebral-palsy"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-27-mordiscos-y-agresividad-ninos-3-a-5-anos",
     "fecha": "2026-12-27",
     "titulo": "Mordiscos y agresividad en niños de 3 a 5 años: ¿qué hacer si tu hijo muerde o pega?",
