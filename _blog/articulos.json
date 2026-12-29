@@ -1,5 +1,70 @@
 [
   {
+    "slug": "2026-12-29-experimentos-caseros-ninos-3-a-5-anos",
+    "fecha": "2026-12-29",
+    "titulo": "Experimentos caseros para niños de 3 a 5 años: ¿cómo despertar el pensamiento científico en casa?",
+    "titulo_seo": "Experimentos caseros para niños de 3 a 5 años: 8 ideas fáciles",
+    "emoji": "🔬",
+    "descripcion": "Experimentos caseros para niños de 3 a 5 años: 8 ideas seguras y fáciles, cómo acompañar a tu hijo con preguntas y qué precauciones tener en casa.",
+    "resumen": "Ocho experimentos sencillos y seguros para hacer en casa con materiales cotidianos, y consejos para acompañar a tu hijo a observar, predecir y descubrir sin darle todas las respuestas.",
+    "categoria": "educacion",
+    "minutos": 7,
+    "palabras_clave": [
+      "experimentos caseros para niños",
+      "experimentos para niños de 3 a 5 años",
+      "ciencia para preescolares",
+      "pensamiento científico en niños",
+      "exploración del medio",
+      "actividades para niños en casa",
+      "club de ciencia para niños",
+      "jardín infantil en Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Desde qué edad un niño puede hacer experimentos?",
+        "respuesta": "Desde muy pequeños los niños exploran y experimentan. Entre los 3 y 5 años pueden hacer experimentos sencillos, siempre con un adulto al lado y con materiales seguros."
+      },
+      {
+        "pregunta": "¿Qué experimentos fáciles puedo hacer con mi hijo de 3 años?",
+        "respuesta": "Flota o se hunde, mezclar agua con colorante vegetal, derretir hielo al sol y a la sombra o jugar con sombras usando una linterna."
+      },
+      {
+        "pregunta": "¿Debo explicarle a mi hijo por qué pasa cada cosa?",
+        "respuesta": "Es mejor preguntar primero qué cree que va a pasar y qué observa. Acompañarlo a buscar la respuesta le enseña más que darle la explicación de inmediato."
+      },
+      {
+        "pregunta": "¿Qué materiales evitar en experimentos con niños pequeños?",
+        "respuesta": "Objetos pequeños que quepan en la boca, bombas o globos de látex, pilas de botón, fuego, agua caliente, productos de aseo y medicamentos."
+      },
+      {
+        "pregunta": "¿Qué aprende un niño haciendo experimentos?",
+        "respuesta": "Desarrolla la observación, el lenguaje, la relación causa y efecto, la paciencia, la motricidad fina y la tolerancia al error."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "Ministerio de Educación Nacional — Documento N.° 24: La exploración del medio en la educación inicial",
+        "url": "https://www.mineducacion.gov.co:443/1780/articles-341880_archivo_pdf_doc_24.pdf"
+      },
+      {
+        "titulo": "NSTA — Position Statement: Early Childhood Science Education",
+        "url": "https://www.nsta.org/nstas-official-positions/early-childhood-science-education"
+      },
+      {
+        "titulo": "NAEYC — Promoting Children's Science Learning One Step at a Time",
+        "url": "https://www.naeyc.org/node/2379"
+      },
+      {
+        "titulo": "Head Start (ECLKC) — Effective Practice Guides: Scientific Inquiry",
+        "url": "https://headstart.gov/school-readiness/effective-practice-guides/scientific-inquiry-do"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Choking Prevention",
+        "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/pages/Choking-Prevention.aspx"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-28-nino-zurdo-lateralidad-3-a-5-anos",
     "fecha": "2026-12-28",
     "titulo": "¿Mi hijo es zurdo? Lateralidad en niños de 3 a 5 años: qué es normal y cómo apoyarlo",
