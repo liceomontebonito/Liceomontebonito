@@ -1,5 +1,74 @@
 [
   {
+    "slug": "2026-12-30-autocuidado-prevencion-abuso-sexual-infantil-ninos-3-a-5-anos",
+    "fecha": "2026-12-30",
+    "titulo": "Prevención del abuso sexual infantil: ¿cómo enseñar autocuidado del cuerpo a niños de 3 a 5 años?",
+    "titulo_seo": "Prevención del abuso sexual infantil: autocuidado desde los 3",
+    "emoji": "🛡️",
+    "descripcion": "Prevención del abuso sexual infantil desde casa: cómo enseñar autocuidado a niños de 3 a 5 años, señales de alerta y qué hacer si tu hijo te cuenta algo.",
+    "resumen": "Siete enseñanzas sencillas para que tu hijo de 3 a 5 años conozca su cuerpo, sepa decir no y confíe en contarte cualquier cosa, además de qué hacer y a dónde llamar en Colombia si algo te preocupa.",
+    "categoria": "sociedad",
+    "minutos": 7,
+    "palabras_clave": [
+      "prevención del abuso sexual infantil",
+      "autocuidado del cuerpo en niños",
+      "educación sexual en preescolar",
+      "partes privadas del cuerpo niños",
+      "secretos buenos y secretos malos",
+      "Línea 141 ICBF",
+      "crianza respetuosa",
+      "jardín infantil en Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿A qué edad se le enseña a un niño sobre autocuidado del cuerpo?",
+        "respuesta": "Desde los primeros años. Entre los 3 y 5 años ya puede aprender los nombres reales de su cuerpo, cuáles partes son privadas y que puede decir no y contarte cualquier cosa."
+      },
+      {
+        "pregunta": "¿Debo usar los nombres reales de las partes íntimas?",
+        "respuesta": "Sí. UNICEF, la Academia Americana de Pediatría y el Child Mind Institute lo recomiendan: los nombres correctos le permiten expresarse con claridad y le muestran que no es un tema prohibido."
+      },
+      {
+        "pregunta": "¿Cómo explicarle a mi hijo la diferencia entre secretos?",
+        "respuesta": "Los secretos que alegran, como una sorpresa, se cuentan pronto. Los que le dan miedo, vergüenza o tienen que ver con su cuerpo siempre se le cuentan a un adulto de confianza."
+      },
+      {
+        "pregunta": "¿Dónde denunciar un caso de abuso sexual infantil en Colombia?",
+        "respuesta": "En la Línea 141 del ICBF, gratuita y disponible las 24 horas, en la línea 123 de la Policía Nacional, en un Centro Zonal del ICBF o en la Fiscalía."
+      },
+      {
+        "pregunta": "¿Obligar a mi hijo a saludar de beso está mal?",
+        "respuesta": "Es mejor no obligarlo. Puede saludar con la mano o chocando los cinco; así aprende que su cuerpo es suyo y que puede decidir sobre el contacto físico."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "HealthyChildren (AAP) — Cómo proteger a su hijo del abuso sexual",
+        "url": "https://www.healthychildren.org/Spanish/safety-prevention/at-home/Paginas/Sexual-Abuse.aspx"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Comportamientos sexuales en niños pequeños: qué es normal y qué no",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/preschool/Paginas/sexual-behaviors-young-children.aspx"
+      },
+      {
+        "titulo": "Child Mind Institute — 10 formas de enseñar a su hijo a prevenir el abuso sexual",
+        "url": "https://childmind.org/es/articulo/10-formas-de-ensenar-a-su-hijo-a-prevenir-el-abuso-sexual/"
+      },
+      {
+        "titulo": "UNICEF — Prevención del abuso sexual infantil",
+        "url": "https://www.unicef.org/cuba/prevencion-del-abuso-sexual-infantil"
+      },
+      {
+        "titulo": "ICBF — Línea 141",
+        "url": "https://www.icbf.gov.co/noticias/linea-141"
+      },
+      {
+        "titulo": "Función Pública — Ley 1146 de 2007",
+        "url": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=25669"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-29-experimentos-caseros-ninos-3-a-5-anos",
     "fecha": "2026-12-29",
     "titulo": "Experimentos caseros para niños de 3 a 5 años: ¿cómo despertar el pensamiento científico en casa?",
