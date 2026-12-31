@@ -1,5 +1,74 @@
 [
   {
+    "slug": "2026-12-31-atencion-y-concentracion-ninos-3-a-5-anos-juegos",
+    "fecha": "2026-12-31",
+    "titulo": "Atención y concentración en niños de 3 a 5 años: ¿cuánto es normal y qué juegos ayudan?",
+    "titulo_seo": "Atención y concentración en niños de 3 a 5 años: 10 juegos",
+    "emoji": "🎯",
+    "descripcion": "Atención y concentración en niños de 3 a 5 años: cuánto tiempo es normal, qué la afecta, 10 juegos para practicarla en casa y cuándo consultar.",
+    "resumen": "Cuánto tiempo puede concentrarse tu hijo de 3 a 5 años, qué es la función ejecutiva y diez juegos sencillos para fortalecer su atención en casa, además de las señales para consultar al pediatra.",
+    "categoria": "desarrollo",
+    "minutos": 7,
+    "palabras_clave": [
+      "atención y concentración en niños",
+      "juegos para la atención",
+      "función ejecutiva en preescolar",
+      "niño se distrae fácilmente",
+      "concentración en niños de 3 a 5 años",
+      "memoria de trabajo niños",
+      "autocontrol en preescolares",
+      "jardín infantil en Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Cuánto tiempo puede concentrarse un niño de 5 años?",
+        "respuesta": "Según los CDC, hacia los 5 años la mayoría presta atención entre 5 y 10 minutos a una actividad como un cuento o una manualidad. El tiempo frente a pantallas no cuenta."
+      },
+      {
+        "pregunta": "¿Es normal que mi hijo de 3 años se distraiga todo el tiempo?",
+        "respuesta": "En la mayoría de los casos sí. Casi todos los preescolares muestran algo de distracción e inquietud; lo importante es que vaya disminuyendo con el tiempo y que no interfiera en casa y en el jardín."
+      },
+      {
+        "pregunta": "¿Qué juegos ayudan a mejorar la atención en preescolar?",
+        "respuesta": "Baile congelado, Simón dice, veo veo, canciones con gestos, juego de roles, lotería al revés, rompecabezas, clasificar objetos y cocinar juntos."
+      },
+      {
+        "pregunta": "¿Las pantallas afectan la concentración de los niños?",
+        "respuesta": "Los videos rápidos atrapan la atención desde afuera y no entrenan la capacidad del niño de dirigirla. Conviene limitar las pantallas y apagar el televisor de fondo."
+      },
+      {
+        "pregunta": "¿Cuándo consultar por problemas de atención en mi hijo?",
+        "respuesta": "Si la inquietud o la distracción son muy intensas, le causan problemas en casa y en el jardín, parece no escuchar con frecuencia o pierde habilidades. El pediatra orientará la valoración."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "CDC — Indicadores del desarrollo a los 5 años",
+        "url": "https://cdc.gov/act-early/es/milestones/5-years.html"
+      },
+      {
+        "titulo": "Center on the Developing Child (Harvard) — Actividades de función ejecutiva para niños de 3 a 5 años",
+        "url": "https://developingchild.harvard.edu/wp-content/uploads/2020/03/EF-Activities-for-3-5-yrs_SP.pdf"
+      },
+      {
+        "titulo": "Center on the Developing Child (Harvard) — En breve: la función ejecutiva",
+        "url": "https://developingchild.harvard.edu/translation/en-breve-la-funcion-ejecutiva-habilidades-para-la-vida-y-el-aprendizaje"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Señales tempranas de advertencia del TDAH",
+        "url": "https://www.healthychildren.org/Spanish/health-issues/conditions/adhd/Paginas/Early-Warning-Signs-of-ADHD.aspx"
+      },
+      {
+        "titulo": "Child Mind Institute — No todos los problemas de atención son TDAH",
+        "url": "https://childmind.org/es/articulo/no-todos-los-problemas-de-atencion-son-tdah/"
+      },
+      {
+        "titulo": "Ministerio de Educación Nacional — Actividades rectoras de la primera infancia",
+        "url": "https://www.mineducacion.gov.co/portal/Educacion-inicial/Sistema-de-Educacion-Inicial/178032:Actividades-rectoras-de-la-primera-infancia-y-de-la-educacion-inicial"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-30-autocuidado-prevencion-abuso-sexual-infantil-ninos-3-a-5-anos",
     "fecha": "2026-12-30",
     "titulo": "Prevención del abuso sexual infantil: ¿cómo enseñar autocuidado del cuerpo a niños de 3 a 5 años?",

@@ -6,7 +6,15 @@
     <atom:link href="https://liceomontebonito.com/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Crianza, desarrollo infantil y educación preescolar para familias de niños de 3 a 5 años.</description>
     <language>es-co</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:00:00 -0500</lastBuildDate>
+    <item>
+      <title>Atención y concentración en niños de 3 a 5 años: ¿cuánto es normal y qué juegos ayudan?</title>
+      <link>https://liceomontebonito.com/blog/2026-12-31-atencion-y-concentracion-ninos-3-a-5-anos-juegos.html</link>
+      <guid isPermaLink="true">https://liceomontebonito.com/blog/2026-12-31-atencion-y-concentracion-ninos-3-a-5-anos-juegos.html</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
+      <category>Desarrollo infantil</category>
+      <description>Atención y concentración en niños de 3 a 5 años: cuánto tiempo es normal, qué la afecta, 10 juegos para practicarla en casa y cuándo consultar.</description>
+    </item>
     <item>
       <title>Prevención del abuso sexual infantil: ¿cómo enseñar autocuidado del cuerpo a niños de 3 a 5 años?</title>
       <link>https://liceomontebonito.com/blog/2026-12-30-autocuidado-prevencion-abuso-sexual-infantil-ninos-3-a-5-anos.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 27 Jul 2025 06:00:00 -0500</pubDate>
       <category>Noticias</category>
       <description>Bienvenida al blog del Liceo Montebonito.</description>
-    </item>
-    <item>
-      <title>Causas de la baja natalidad en Colombia</title>
-      <link>https://liceomontebonito.com/blog/2025-07-27-baja-natalidad.html</link>
-      <guid isPermaLink="true">https://liceomontebonito.com/blog/2025-07-27-baja-natalidad.html</guid>
-      <pubDate>Sun, 27 Jul 2025 06:00:00 -0500</pubDate>
-      <category>Sociedad</category>
-      <description>Análisis de las causas de la baja natalidad en Colombia: educación, economía, anticoncepción y cambios culturales.</description>
     </item>
   </channel>
 </rss>
