@@ -1,5 +1,70 @@
 [
   {
+    "slug": "2027-01-01-adaptacion-al-jardin-ninos-3-a-5-anos",
+    "fecha": "2027-01-01",
+    "titulo": "Adaptación al jardín: ¿cómo ayudar a tu hijo de 3 a 5 años en sus primeras semanas?",
+    "titulo_seo": "Adaptación al jardín en niños de 3 a 5 años: guía para padres",
+    "emoji": "🎒",
+    "descripcion": "Adaptación al jardín en niños de 3 a 5 años: cuánto dura, cómo prepararlo en casa, despedidas sin drama, qué es normal y cuándo consultar.",
+    "resumen": "Qué esperar durante el periodo de adaptación al jardín, cómo preparar a tu hijo de 3 a 5 años desde casa, cómo acompañarlo en las primeras semanas y cuándo pedir apoyo profesional.",
+    "categoria": "familia",
+    "minutos": 7,
+    "palabras_clave": [
+      "adaptación al jardín",
+      "periodo de adaptación",
+      "primer día en el jardín",
+      "niño llora al entrar al jardín",
+      "regreso a clases preescolar",
+      "adaptación al preescolar 3 a 5 años",
+      "despedida en el jardín",
+      "jardín infantil en Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Cuánto dura la adaptación al jardín?",
+        "respuesta": "No hay un tiempo fijo: depende de cada niño. Lo esperable es que, con los días, las despedidas sean más cortas y el niño llegue más tranquilo. Si tras varias semanas el malestar no disminuye, conviene consultar."
+      },
+      {
+        "pregunta": "¿Es normal que mi hijo llore al entrar al jardín?",
+        "respuesta": "Sí. Es una reacción frecuente en los primeros días y la mayoría de los niños se calma pocos minutos después de que el adulto se va."
+      },
+      {
+        "pregunta": "¿Es mejor irme sin que mi hijo me vea para que no llore?",
+        "respuesta": "No. Salir a escondidas puede hacer que se sienta abandonado. Lo recomendable es una despedida breve, cariñosa y siempre igual, y luego irse enseguida."
+      },
+      {
+        "pregunta": "¿Cómo preparar a mi hijo para su primer día en el jardín?",
+        "respuesta": "Visiten juntos el jardín, jueguen a ir al colegio, ajusten las horas de sueño unos días antes, practiquen pequeñas autonomías y hablen del jardín con entusiasmo."
+      },
+      {
+        "pregunta": "¿Cuándo preocuparse por la adaptación al jardín?",
+        "respuesta": "Si el malestar aumenta tras varias semanas, el niño se niega de forma extrema a ir, tiene dolores frecuentes de cabeza o estómago o hay cambios marcados en sueño o alimentación. Consulta al pediatra."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "UNICEF América Latina y el Caribe — Cómo preparar a tus hijos para preescolar",
+        "url": "https://www.unicef.org/lac/como-preparar-a-tus-hijos-para-preescolar"
+      },
+      {
+        "titulo": "KidsHealth — Ayudar a su hijo a adaptarse al preescolar",
+        "url": "https://kidshealth.org/RadyChildrens/es/parents/adjust-to-preschool.html"
+      },
+      {
+        "titulo": "Child Mind Institute — Ansiedad por el regreso a la escuela",
+        "url": "https://childmind.org/es/articulo/ansiedad-por-el-regreso-a-la-escuela/"
+      },
+      {
+        "titulo": "Ministerio de Educación del Perú — El proceso de adaptación en Educación Inicial",
+        "url": "https://repositorio.minedu.gob.pe/bitstream/handle/20.500.12799/10165/El%20proceso%20de%20adaptaci%C3%B3n%20en%20Educaci%C3%B3n%20Inicial%20Favorecer%20y%20acompa%C3%B1ar%20con%20amor%20el%20proceso%20de%20adaptaci%C3%B3n.pdf?sequence=1"
+      },
+      {
+        "titulo": "HealthyChildren (AAP) — Consejos para el regreso a la escuela",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/gradeschool/school/Paginas/back-to-school-tips.aspx"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-31-atencion-y-concentracion-ninos-3-a-5-anos-juegos",
     "fecha": "2026-12-31",
     "titulo": "Atención y concentración en niños de 3 a 5 años: ¿cuánto es normal y qué juegos ayudan?",
