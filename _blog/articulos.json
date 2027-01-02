@@ -1,5 +1,70 @@
 [
   {
+    "slug": "2027-01-02-preparacion-para-primero-transicion-nino-listo",
+    "fecha": "2027-01-02",
+    "titulo": "Preparación para primero: ¿cómo saber si tu hijo está listo para pasar de transición a primero?",
+    "titulo_seo": "Preparación para primero: ¿tu hijo está listo? Guía",
+    "emoji": "✏️",
+    "descripcion": "Preparación para primero: qué habilidades importan de verdad, si debe saber leer, qué dice la norma colombiana y cómo acompañar a tu hijo desde casa.",
+    "resumen": "Qué significa realmente estar listo para primero, por qué no se trata de adelantar la lectoescritura y qué actividades sencillas ayudan en casa a niños de transición.",
+    "categoria": "educacion",
+    "minutos": 7,
+    "palabras_clave": [
+      "preparación para primero",
+      "paso de transición a primero",
+      "mi hijo está listo para primero",
+      "aprestamiento escolar",
+      "habilidades para entrar a primero",
+      "debe saber leer antes de primero",
+      "grado transición Colombia",
+      "preescolar en Dosquebradas"
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Mi hijo debe saber leer y escribir para entrar a primero?",
+        "respuesta": "No es un requisito. La lectura y la escritura formal se trabajan en la básica primaria; antes, lo más valioso es el contacto diario y placentero con cuentos, canciones y conversaciones."
+      },
+      {
+        "pregunta": "¿Un niño puede perder el grado de transición en Colombia?",
+        "respuesta": "No. Según el Decreto 1411 de 2022, la promoción de transición a primero es automática y en la educación inicial no se reprueban grados ni actividades."
+      },
+      {
+        "pregunta": "¿Qué habilidades necesita un niño para estar listo para primero?",
+        "respuesta": "Autonomía en el día a día, lenguaje para expresarse, capacidad de esperar turnos y seguir normas sencillas, curiosidad por aprender y una buena base motriz."
+      },
+      {
+        "pregunta": "¿Cómo preparar a mi hijo para primero en casa?",
+        "respuesta": "Lean juntos a diario, jueguen con rimas y sonidos, cuenten objetos en la vida real, denle pequeñas responsabilidades, favorezcan el juego con otros niños y cuiden las rutinas de sueño."
+      },
+      {
+        "pregunta": "¿Cuándo consultar si creo que mi hijo no está listo para primero?",
+        "respuesta": "Habla primero con su docente. Consulta al pediatra o a un profesional si le cuesta mucho hacerse entender, no sigue instrucciones sencillas, tiene gran dificultad para relacionarse o pierde habilidades que ya tenía."
+      }
+    ],
+    "fuentes": [
+      {
+        "titulo": "HealthyChildren (AAP) — ¿Está su hijo preparado para la escuela?",
+        "url": "https://www.healthychildren.org/Spanish/ages-stages/preschool/Paginas/Is-Your-Child-Ready-for-School.aspx"
+      },
+      {
+        "titulo": "Child Mind Institute — ¿Está su hijo preparado para el kínder?",
+        "url": "https://childmind.org/es/articulo/esta-su-hijo-preparado-para-el-kinder/"
+      },
+      {
+        "titulo": "Ministerio de Educación Nacional — ¡Todos listos! Para acompañar las transiciones de las niñas y los niños en el entorno educativo",
+        "url": "https://escuelasecretarias.mineducacion.gov.co/sites/default/files/2022-11/9.1%20Todos%20listos%20para%20acompa%C3%B1ar%20las%20transiciones%20de%20las%20ni%C3%B1as%20y%20ni%C3%B1os%20en%20entornos%20educativos.pdf"
+      },
+      {
+        "titulo": "Decreto 1411 de 2022 — Educación inicial y preescolar integral (Normograma ICFES)",
+        "url": "https://normograma.icfes.gov.co/docs/pdf/decreto_1411_2022.pdf"
+      },
+      {
+        "titulo": "Ministerio de Educación Nacional — La educación inicial en el marco de la atención integral (nota técnica, 2022)",
+        "url": "https://ote.mineducacion.gov.co/sites/default/files/otepublic/2022-06/Educacion-inicial.pdf"
+      }
+    ]
+  },
+  {
     "slug": "2027-01-01-adaptacion-al-jardin-ninos-3-a-5-anos",
     "fecha": "2027-01-01",
     "titulo": "Adaptación al jardín: ¿cómo ayudar a tu hijo de 3 a 5 años en sus primeras semanas?",

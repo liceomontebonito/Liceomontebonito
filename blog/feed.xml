@@ -6,7 +6,15 @@
     <atom:link href="https://liceomontebonito.com/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Crianza, desarrollo infantil y educación preescolar para familias de niños de 3 a 5 años.</description>
     <language>es-co</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:00:00 -0500</lastBuildDate>
+    <item>
+      <title>Preparación para primero: ¿cómo saber si tu hijo está listo para pasar de transición a primero?</title>
+      <link>https://liceomontebonito.com/blog/2027-01-02-preparacion-para-primero-transicion-nino-listo.html</link>
+      <guid isPermaLink="true">https://liceomontebonito.com/blog/2027-01-02-preparacion-para-primero-transicion-nino-listo.html</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 -0500</pubDate>
+      <category>Educación</category>
+      <description>Preparación para primero: qué habilidades importan de verdad, si debe saber leer, qué dice la norma colombiana y cómo acompañar a tu hijo desde casa.</description>
+    </item>
     <item>
       <title>Adaptación al jardín: ¿cómo ayudar a tu hijo de 3 a 5 años en sus primeras semanas?</title>
       <link>https://liceomontebonito.com/blog/2027-01-01-adaptacion-al-jardin-ninos-3-a-5-anos.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
       <category>Desarrollo infantil</category>
       <description>Tiempo de pantalla en niños de 3 a 5 años: lo que recomiendan la OMS y los pediatras, señales de exceso y cómo poner límites en casa sin peleas.</description>
-    </item>
-    <item>
-      <title>¿A qué edad entra un niño a prejardín, jardín y transición en Colombia?</title>
-      <link>https://liceomontebonito.com/blog/2026-12-03-edad-prejardin-jardin-transicion-colombia.html</link>
-      <guid isPermaLink="true">https://liceomontebonito.com/blog/2026-12-03-edad-prejardin-jardin-transicion-colombia.html</guid>
-      <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
-      <category>Educación</category>
-      <description>Prejardín, jardín y transición: edades en Colombia, qué grado es obligatorio, si hay examen de admisión y cómo elegir un buen jardín infantil.</description>
     </item>
   </channel>
 </rss>
